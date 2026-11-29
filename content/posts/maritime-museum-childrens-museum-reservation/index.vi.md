@@ -22,7 +22,7 @@ tags: ["Bảo tàng Thiếu nhi Bảo tàng Hàng hải Quốc gia", "đặt ch�
 
 Bảo tàng Thiếu nhi mở từ thứ Ba đến Chủ nhật, thứ Hai nghỉ cùng bảo tàng. Lượt 6 bắt đầu lúc 17:20 chỉ có vào cuối tuần và ngày lễ trong khoảng từ tháng 4 đến tháng 9, nên mùa đông lượt 16:00 là lượt cuối.
 
-Mỗi lượt nhận **60 người, tính gộp cả người lớn lẫn trẻ nhỏ**. Nhà bốn người đi là dùng hết bốn chỗ, nên các lượt buổi trưa cuối tuần kín nhanh hơn bạn nghĩ. Tới bảo tàng, bạn hãy ghé quầy thông tin tầng 2 lấy lượt trước, rồi mới đi xem các phòng trưng bày.
+Mỗi lượt nhận **60 người, tính gộp cả người lớn lẫn trẻ nhỏ**. Nhà bốn người đi là dùng hết bốn chỗ. Tới bảo tàng, bạn hãy ghé quầy thông tin tầng 2 lấy lượt trước, rồi mới đi xem các phòng trưng bày.
 
 ## Thứ tự đăng ký tại chỗ
 

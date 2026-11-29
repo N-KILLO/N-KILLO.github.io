@@ -22,7 +22,7 @@ tags: ["National Maritime Museum Children's Museum", "National Maritime Museum C
 
 It opens from Tuesday to Sunday and closes on Mondays along with the museum. A sixth session starting at 17:20 only runs on weekends and public holidays between April and September, so in winter the 16:00 session is the last one.
 
-Each session takes **60 people, adults and infants all counted together**. A family of four uses four places, so the midday sessions on weekends fill up faster than you would expect. When you reach the museum, go to the 2nd floor information desk before the exhibition halls and get your session first.
+Each session takes **60 people, adults and infants all counted together**. A family of four uses four places. When you reach the museum, go to the 2nd floor information desk before the exhibition halls and get your session first.
 
 ## How on-site sign-up works
 
