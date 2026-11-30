@@ -26,7 +26,7 @@ tags: ["giảm giá Busan X the Sky", "Busan X the Sky", "giảm giá sinh nhậ
 
 Mốc tính không phải ngày sinh mà là **tháng có sinh nhật**. Sinh ngày 25/12 thì đi ngày 1/12 vẫn được áp dụng. Người có sinh nhật và một người đi cùng đều được giảm 30%, nên hai người lớn từ 58.000 won còn 40.600 won. Chênh nhau 17.400 won.
 
-Đi ba người thì chỉ hai người được giảm, người còn lại trả giá niêm yết. Ba người lớn là 69.600 won. Và phải có giấy tờ tùy thân của chính người có sinh nhật thì mới vào được. Bạn hỏi trước xem trong nhóm có ai sinh nhật tháng này không nhé.
+Đi ba người thì chỉ hai người được giảm, người còn lại trả giá niêm yết. Ba người lớn là 69.600 won. Và để được giảm giá sinh nhật, người có sinh nhật phải xuất trình giấy tờ tùy thân của chính mình. Bạn hỏi trước xem trong nhóm có ai sinh nhật tháng này không nhé.
 
 ## Vé 2 lần: chỉ dành cho ai định lên hai lần
 

@@ -26,7 +26,7 @@ tags: ["Busan X the Sky discount", "Busan X the Sky birthday discount", "Busan X
 
 What counts is **the month your birthday falls in**. The date doesn't matter. If you were born on December 25, you get the discount on December 1 too. The one person who comes with you also gets 30% off, so two adults pay ₩40,600 where they would have paid ₩58,000. That is ₩17,400 less.
 
-With three people, only two get the discount and the third pays the regular price. For three adults that comes to ₩69,600. The birthday person also has to show their own ID to get in. So before anything else, ask whether anyone in your group has a birthday this month.
+With three people, only two get the discount and the third pays the regular price. For three adults that comes to ₩69,600. To get the birthday discount, the birthday person has to show their own ID. So before anything else, ask whether anyone in your group has a birthday this month.
 
 ## Two-visit ticket: only if you are going twice
 
