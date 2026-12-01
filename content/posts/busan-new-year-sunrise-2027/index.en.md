@@ -39,7 +39,7 @@ These are the times for Busan published by the Korea Astronomy and Space Science
 
 If you miss January 1, sunrise on the 2nd and 3rd is at 07:32 as well. If the first-day crowds put you off, go on the weekend, the 2nd or 3rd, and you see the same sun.
 
-"Starts to get light" is the start of civil twilight. The horizon turns red from 28 minutes before sunrise, and that is when photos start to look good. Work backwards from **arriving by 07:00** to decide when to leave.
+"Starts to get light" is the start of civil twilight. The sky starts to get light 28 minutes before sunrise, and that is when photos start to look good. Work backwards from **arriving by 07:00** to decide when to leave.
 
 ## Five sunrise spots in Busan
 

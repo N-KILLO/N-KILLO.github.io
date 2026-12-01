@@ -6,7 +6,7 @@ categories: ["Busan Trip Planning"]
 tags: ["Busan sunrise time", "January 1 sunrise time", "Busan sunrise 2027", "Busan New Year sunrise", "New Year sunrise Korea", "Busan first sunrise", "Busan first subway", "Busan travel"]
 ---
 
-**07:32.** That is when the sun comes up over the horizon in Busan on Friday, January 1, 2027. The sky starts turning red 28 minutes earlier, at 07:04, so aim to **be standing in your spot by 7:00**. (Korea Astronomy and Space Science Institute, times for Busan, checked December 1, 2026)
+**07:32.** That is when the sun comes up over the horizon in Busan on Friday, January 1, 2027. The sky starts to get light 28 minutes earlier, at 07:04, so aim to **be standing in your spot by 7:00**. (Korea Astronomy and Space Science Institute, times for Busan, checked December 1, 2026)
 
 {{< figure src="gwangan-bridge-sunrise-aerial.jpg" alt="Gwangan Bridge seen from the air, with the sun risen above the high-rise buildings behind it and the sea tinted orange" caption="The sun coming up beyond Gwangan Bridge. Sunrise in Busan on January 1, 2027 is at 07:32 (Korea Astronomy and Space Science Institute, checked December 2026) (June 2024) · Photo: Korea Tourism Organization (PhoKo), Lee Byeong-hyeon · KOGL Type 1" >}}
 
@@ -21,7 +21,7 @@ tags: ["Busan sunrise time", "January 1 sunrise time", "Busan sunrise 2027", "Bu
 
 Sunrise is at 07:32 on all four days. If you oversleep on New Year's Day, or it turns out cloudy, go on Saturday the 2nd or Sunday the 3rd and the sun comes up at the same time.
 
-"Starts to get light" is the start of civil twilight. The sun is still below the horizon, but it is bright enough to walk without a torch, and this is when the sky along the horizon changes colour fastest.
+"Starts to get light" is the start of civil twilight. The sun is still below the horizon, but it is bright enough to walk without a torch.
 
 ## Sunrise means the moment the top of the sun shows
 

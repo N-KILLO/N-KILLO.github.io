@@ -6,7 +6,7 @@ categories: ["Chuẩn bị đi Busan"]
 tags: ["giờ mặt trời mọc Busan", "mặt trời mọc ngày 1/1", "bình minh Busan 2027", "giờ bình minh Busan", "bình minh năm mới Busan", "ngắm bình minh Busan", "bình minh năm mới", "du lịch Busan"]
 ---
 
-**07:32 nhé.** Đó là giờ mặt trời nhô lên khỏi đường chân trời ở Busan vào thứ Sáu 1/1/2027. Có điều trời đã bắt đầu đỏ từ 07:04, sớm hơn 28 phút, nên bạn đặt mục tiêu **đứng sẵn ở chỗ ngắm trước 7 giờ**. (Giờ tính cho Busan của Viện Thiên văn và Khoa học Vũ trụ Hàn Quốc (한국천문연구원), kiểm tra ngày 1/12/2026)
+**07:32 nhé.** Đó là giờ mặt trời nhô lên khỏi đường chân trời ở Busan vào thứ Sáu 1/1/2027. Có điều trời đã bắt đầu sáng từ 07:04, sớm hơn 28 phút, nên bạn đặt mục tiêu **đứng sẵn ở chỗ ngắm trước 7 giờ**. (Giờ tính cho Busan của Viện Thiên văn và Khoa học Vũ trụ Hàn Quốc (한국천문연구원), kiểm tra ngày 1/12/2026)
 
 {{< figure src="gwangan-bridge-sunrise-aerial.jpg" alt="Cầu Gwangan nhìn từ trên cao, mặt trời nhô lên trên dãy nhà cao tầng phía sau, mặt biển nhuộm màu cam" caption="Mặt trời lên phía sau cầu Gwangan. Ngày 1/1/2027 mặt trời mọc ở Busan lúc 07:32 (Viện Thiên văn và Khoa học Vũ trụ Hàn Quốc, kiểm tra tháng 12/2026) (6/2024) · Ảnh: Tổng cục Du lịch Hàn Quốc (PhoKo), Lee Byeong-hyeon · KOGL loại 1" >}}
 
@@ -21,7 +21,7 @@ tags: ["giờ mặt trời mọc Busan", "mặt trời mọc ngày 1/1", "bình 
 
 Cả bốn ngày mặt trời đều mọc lúc 07:32. Sáng mồng một lỡ ngủ quên hoặc trời nhiều mây thì bạn đi vào thứ Bảy ngày 2 hay Chủ nhật ngày 3, mặt trời vẫn mọc đúng giờ đó.
 
-「Trời bắt đầu sáng」 là lúc rạng đông dân dụng bắt đầu. Mặt trời vẫn còn dưới đường chân trời nhưng trời đã đủ sáng để đi bộ không cần đèn pin, và đây cũng là lúc màu trời phía chân trời đổi nhanh nhất.
+「Trời bắt đầu sáng」 là lúc rạng đông dân dụng bắt đầu. Mặt trời vẫn còn dưới đường chân trời nhưng trời đã đủ sáng để đi bộ không cần đèn pin.
 
 ## Giờ mặt trời mọc là 「lúc mép trên của mặt trời ló ra」
 

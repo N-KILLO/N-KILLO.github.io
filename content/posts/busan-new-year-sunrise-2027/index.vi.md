@@ -39,7 +39,7 @@ tags: ["ngắm bình minh Busan", "giờ mặt trời mọc Busan", "điểm ng�
 
 Lỡ ngày 1/1 thì ngày 2 và ngày 3 mặt trời vẫn mọc đúng 07:32. Nếu ngại cảnh chen chúc hôm mồng một, bạn đi vào thứ Bảy ngày 2 hoặc Chủ nhật ngày 3 thì mặt trời vẫn thế.
 
-「Trời bắt đầu sáng」 là lúc rạng đông dân dụng bắt đầu. Đường chân trời đỏ dần từ 28 phút trước khi mặt trời mọc, nên chụp ảnh từ lúc này là đẹp. Bạn lấy mốc **có mặt trước 07:00** rồi tính ngược lại giờ xuất phát.
+「Trời bắt đầu sáng」 là lúc rạng đông dân dụng bắt đầu. Trời bắt đầu sáng từ 28 phút trước khi mặt trời mọc, nên chụp ảnh từ lúc này là đẹp. Bạn lấy mốc **có mặt trước 07:00** rồi tính ngược lại giờ xuất phát.
 
 ## 5 điểm ngắm bình minh ở Busan
 
