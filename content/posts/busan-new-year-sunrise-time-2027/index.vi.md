@@ -21,7 +21,7 @@ tags: ["giờ mặt trời mọc Busan", "mặt trời mọc ngày 1/1", "bình 
 
 Cả bốn ngày mặt trời đều mọc lúc 07:32. Sáng mồng một lỡ ngủ quên hoặc trời nhiều mây thì bạn đi vào thứ Bảy ngày 2 hay Chủ nhật ngày 3, mặt trời vẫn mọc đúng giờ đó.
 
-「Trời bắt đầu sáng」 là lúc rạng đông dân dụng bắt đầu. Mặt trời vẫn còn dưới đường chân trời nhưng trời đã đủ sáng để đi bộ không cần đèn pin.
+「Trời bắt đầu sáng」 là lúc rạng đông dân dụng bắt đầu. Mặt trời vẫn còn dưới đường chân trời và bầu trời chỉ mới bắt đầu sáng dần. Sáng đến mức nào còn tùy thời tiết hôm đó và khung cảnh xung quanh (đèn đường, nhà cửa, cây cối).
 
 ## Giờ mặt trời mọc là 「lúc mép trên của mặt trời ló ra」
 

@@ -21,7 +21,7 @@ tags: ["Busan sunrise time", "January 1 sunrise time", "Busan sunrise 2027", "Bu
 
 Sunrise is at 07:32 on all four days. If you oversleep on New Year's Day, or it turns out cloudy, go on Saturday the 2nd or Sunday the 3rd and the sun comes up at the same time.
 
-"Starts to get light" is the start of civil twilight. The sun is still below the horizon, but it is bright enough to walk without a torch.
+"Starts to get light" is the start of civil twilight. The sun is still below the horizon and the sky is only starting to brighten. How light it actually feels depends on the weather that day and your surroundings (street lights, buildings, trees).
 
 ## Sunrise means the moment the top of the sun shows
 
