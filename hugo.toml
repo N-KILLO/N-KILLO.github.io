@@ -14,6 +14,8 @@ timeZone = "Asia/Seoul"
 
 [params]
   author = "N-KILLO"
+  # 글별 조회수 API (Cloudflare Worker, views-worker/). 비우면 조회수 표시 없음
+  viewsApi = "https://busan-views.httpswwwcalvinkleincom.workers.dev"
 
 [markup.goldmark.renderer]
   unsafe = false

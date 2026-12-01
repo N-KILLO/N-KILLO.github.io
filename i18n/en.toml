@@ -46,3 +46,6 @@ other = "Tilt to play"
 other = "Views today / total"
 [heroLines]
 other = "Busan|Local|Notes"
+
+[views]
+other = "%s views"

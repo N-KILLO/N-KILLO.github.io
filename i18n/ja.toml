@@ -46,3 +46,6 @@ other = "傾けてみる"
 other = "今日 / 累計の閲覧"
 [heroLines]
 other = "釜山|ローカル|ノート"
+
+[views]
+other = "閲覧 %s"

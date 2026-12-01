@@ -7,7 +7,7 @@
     {{ if and .IsPage (not .Date.IsZero) }}
     <p class="meta">
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
-      {{ if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }} · {{ i18n "updated" }} {{ .Lastmod.Format "2006-01-02" }}{{ end }}
+      {{ if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }} · {{ i18n "updated" }} {{ .Lastmod.Format "2006-01-02" }}{{ end }}{{ if and site.Params.viewsApi (eq .Section "posts") }} <span class="views" data-views="/posts/{{ .File.ContentBaseName }}/" hidden></span>{{ end }}
     </p>
     {{ end }}
   </header>

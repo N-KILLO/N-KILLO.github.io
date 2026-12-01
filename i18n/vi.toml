@@ -46,3 +46,6 @@ other = "Nghiêng thử"
 other = "Lượt xem hôm nay / tổng"
 [heroLines]
 other = "Ghi chú|Busan"
+
+[views]
+other = "%s lượt xem"

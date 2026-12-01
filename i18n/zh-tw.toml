@@ -46,3 +46,6 @@ other = "傾斜看看"
 other = "今日 / 總瀏覽"
 [heroLines]
 other = "釜山|在地|筆記"
+
+[views]
+other = "瀏覽 %s"

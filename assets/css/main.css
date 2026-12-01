@@ -163,6 +163,10 @@ main.wrap{padding-top:36px;padding-bottom:40px}
 .h1-sub{display:block;margin-top:10px;font-size:.5em;line-height:1.45;font-weight:600;letter-spacing:-.01em;color:var(--sub)}
 .post .kicker{margin:0}
 .meta{margin:0;color:var(--sub);font-size:13.5px}
+.views{font:400 12.5px/1.4 var(--serif);font-style:italic;letter-spacing:0;color:var(--sub);white-space:nowrap}
+.views::before{content:"◉";font-style:normal;font-size:9px;margin-right:4px;vertical-align:1px;opacity:.7}
+.cover-cap .views{font-size:inherit;font-style:inherit;color:inherit;opacity:.85}
+.cover-cap .views::before{content:"· "}
 .toc{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--ink);padding:10px 16px;margin-bottom:22px;font-size:15px}
 .toc summary{cursor:pointer;font-weight:800}
 .toc ul{margin:6px 0;padding-left:18px}

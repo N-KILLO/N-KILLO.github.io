@@ -39,7 +39,7 @@
       </picture><noscript><img src="{{ $first.m }}" alt="" width="750" height="938"></noscript></span>
       <script>(function(){var a=document.currentScript.parentNode,c=JSON.parse(a.getAttribute("data-covers")),n=c.length,i=NaN;try{i=parseInt(localStorage.getItem("cover"),10)}catch(e){}i=isNaN(i)?Math.floor(Math.random()*n):(i+1)%n;try{localStorage.setItem("cover",i)}catch(e){}a.querySelector("source").srcset=c[i].d;a.querySelector("img").src=c[i].m})()</script>
       <span class="cover-cap">
-        <span class="k">{{ i18n "latest" }}{{ with $post.Params.categories }} · {{ index . 0 }}{{ end }} · {{ $post.Date.Format "2006.01.02" }}</span>
+        <span class="k">{{ i18n "latest" }}{{ with $post.Params.categories }} · {{ index . 0 }}{{ end }} · {{ $post.Date.Format "2006.01.02" }}{{ if site.Params.viewsApi }} <span class="views" data-views="/posts/{{ $post.File.ContentBaseName }}/" hidden></span>{{ end }}</span>
         <strong>{{ index (split $post.Title "｜") 0 }}</strong>
         <span class="go" aria-hidden="true">→</span>
       </span>

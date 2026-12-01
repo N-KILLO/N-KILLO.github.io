@@ -4,7 +4,7 @@
 {{ partial "head.html" . }}
 <script>(function(d){d.classList.add("js");if(!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("kin")})(document.documentElement)</script>
 </head>
-<body class="k-{{ .Kind }}">
+<body class="k-{{ .Kind }}"{{ with site.Params.viewsApi }} data-views-api="{{ . }}" data-views-fmt="{{ i18n "views" }}"{{ if and $.IsPage (eq $.Section "posts") }} data-views-hit="/posts/{{ $.File.ContentBaseName }}/"{{ end }}{{ end }}>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
@@ -41,6 +41,10 @@
 {{- if not .IsPage }}
 {{ $kin := resources.Get "js/kinetic.js" | minify | fingerprint }}
 <script src="{{ $kin.RelPermalink }}" integrity="{{ $kin.Data.Integrity }}" defer></script>
+{{- end }}
+{{- if site.Params.viewsApi }}
+{{ $vw := resources.Get "js/views.js" | minify | fingerprint }}
+<script src="{{ $vw.RelPermalink }}" integrity="{{ $vw.Data.Integrity }}" defer></script>
 {{- end }}
 </body>
 </html>
