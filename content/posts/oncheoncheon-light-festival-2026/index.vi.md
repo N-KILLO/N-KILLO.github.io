@@ -32,7 +32,7 @@ Lễ hội kéo dài từ thứ Sáu 18/12/2026 đến thứ Tư 10/2/2027. Các
 
 Tháng 12 ở Busan mặt trời lặn trong khoảng 17:11 đến 17:21 (Viện Thiên văn và Khoa học Vũ trụ Hàn Quốc, số liệu tháng 12/2026). Lúc đèn bật 17:00 thì trời vẫn còn sáng. Nếu bạn đi để chụp ảnh thì nên đến sau 17:40.
 
-Có điều, các buổi diễn, xe đồ ăn và chương trình trải nghiệm chỉ kéo dài đến hết 31/12. Sang tháng 1 và tháng 2, bạn cứ tính là chỉ còn đèn của các mô hình. Thích không khí đông vui thì đi trong tháng 12, thích đi dạo yên tĩnh thì đi tháng 1.
+Lịch biểu diễn, xe đồ ăn và chương trình trải nghiệm in trong tờ rơi chính thức kéo dài đến hết 31/12. Tờ rơi không ghi chương trình nào sau ngày đó, nên nếu bạn đi vì busking hay xe đồ ăn thì hãy đi trong tháng 12. Đèn vẫn bật đến 10/2.
 
 ## Có gì để xem? 6 khu chủ đề
 
@@ -64,7 +64,7 @@ Lễ lên đèn ngày đầu tiên diễn ra ở suối Oncheoncheon trước Tr
 | 17:40–17:55 | Tiết mục chúc mừng 「LED Brass Band」 |
 | Từ 17:55 | Chụp ảnh lưu niệm, tham quan khu lễ hội |
 
-Đèn thực sự bật vào khoảng 17:30. Muốn xem khoảnh khắc đó thì bạn có mặt trước Trường Tiểu học Suan muộn nhất là 17:15. Bạn xuống ga Dongnae rồi đi bộ ngược qua các khu là tới.
+Đèn thực sự bật vào khoảng 17:30. Muốn xem khoảnh khắc đó thì bạn có mặt trước Trường Tiểu học Suan muộn nhất là 17:15. Bạn xuống ga Dongnae rồi đi bộ lần lượt từ khu 1 đến hết, điểm cuối chính là trước Trường Tiểu học Suan.
 
 ## Chương trình tháng 12: Quảng trường Hoa Tuyết, xe đồ ăn, xe đạp
 
@@ -145,7 +145,7 @@ Nếu bạn đến Busan sau giữa tháng 1 thì Lễ hội ánh sáng Haeundae
 Đèn bật lúc 17:00, nhưng tháng 12 mặt trời lặn trong khoảng 17:11 đến 17:21. Đi sau 17:40 thì đèn mới lên rõ. Muốn xem cả busking thì bạn đến trước 18:00.
 
 ### Đi vào tháng 1 có xem được không?
-Được, đèn bật đến 10/2/2027. Các chương trình như busking, xe đồ ăn, Quảng trường Hoa Tuyết kết thúc vào 31/12.
+Được, đèn bật đến 10/2/2027. Lịch busking, xe đồ ăn và Quảng trường Hoa Tuyết in trong tờ rơi kéo dài đến hết 31/12.
 
 ### Xuống ở ga nào?
 Ga Dongnae tuyến 1. Ngay bên dưới ga là điểm bắt đầu lễ hội, còn Quảng trường Hoa Tuyết nằm bên dưới cửa ra số 4.

@@ -32,7 +32,7 @@ The festival runs from Friday, December 18, 2026 to Wednesday, February 10, 2027
 
 In December the sun sets in Busan between 17:11 and 17:21 (Korea Astronomy and Space Science Institute, figures for December 2026). When the lights come on at 17:00 the sky is still bright. If you're going for photos, arrive after 17:40.
 
-The performances, food trucks and hands-on activities only run until December 31, though. In January and February, expect just the lit sculptures. Go in December if you want the crowd, and in January if you'd like a quiet walk.
+The performances, food trucks and hands-on activities listed in the official leaflet are scheduled through December 31. The leaflet shows no programs after that date, so go in December if the busking or food trucks are what you're after. The lights stay on until February 10.
 
 ## What is there to see? Six themed zones
 
@@ -64,7 +64,7 @@ The opening-day lighting ceremony is held on Oncheoncheon Stream in front of Sua
 | 17:40–17:55 | Celebration performance: LED brass band |
 | From 17:55 | Commemorative photos, tour of the venue |
 
-The lights actually come on at around 17:30. To see that moment, be in front of Suan Elementary School by 17:15. Get off at Dongnae Station and walk there through the zones in reverse order.
+The lights actually come on at around 17:30. To see that moment, be in front of Suan Elementary School by 17:15. Get off at Dongnae Station and walk the zones in order from zone 1. The last one ends in front of Suan Elementary School.
 
 ## December programs: Snowflake Plaza, food trucks and bikes
 
@@ -145,7 +145,7 @@ It's a festival on a riverside path, with no tickets and nothing to book. You ju
 The lights go on at 17:00, but in December the sun sets between 17:11 and 17:21. Go after 17:40 and you'll see the lights properly. To catch the busking too, arrive before 18:00.
 
 ### Can I still see it in January?
-Yes, the lights stay on until February 10, 2027. Programs such as the busking, food trucks and Snowflake Plaza end on December 31.
+Yes, the lights stay on until February 10, 2027. The busking, food truck and Snowflake Plaza schedules in the leaflet run through December 31.
 
 ### Which station do I get off at?
 Dongnae Station on Line 1. The festival starts right below the station, and the Snowflake Plaza is below Exit 4.
