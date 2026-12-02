@@ -8,7 +8,7 @@ tags: ["đỗ xe làng văn hóa Huinnyeoul", "bãi đỗ xe làng văn hóa Hui
 
 **Làng văn hóa Huinnyeoul (흰여울문화마을) không có bãi đỗ xe riêng. Chỗ gần nhất là bãi đỗ xe công cộng trước đường dạo ven biển Jeoryeong (절영해안산책로), địa chỉ 186-66 Yeongseon-dong 4-ga, Yeongdo-gu, Busan (부산 영도구 영선동4가 186-66). Theo bảng giá của Văn phòng quận Yeongdo, cứ 10 phút là 200 won, cao nhất 4.700 won một ngày.** Thứ Bảy, Chủ nhật và ngày lễ, hai đoạn ven đường gần đó mở cho đỗ miễn phí theo giờ quy định. Mình đã kiểm tra thông tin của Trung tâm Văn hóa Yeongdo (영도문화원) và Văn phòng quận Yeongdo ngày 02/12/2026.
 
-{{< figure src="huinnyeoul-alley-white-houses.jpg" alt="Con ngõ hẹp ở Làng văn hóa Huinnyeoul với những ngôi nhà gạch trắng và chậu cây xếp dọc lối đi" caption="Ngõ trên đường Huinnyeoul-gil. Ngõ hẹp, ô tô không đi được, nên xe đỗ ở bãi công cộng trước đường dạo ven biển Jeoryeong phía dưới làng (10 phút 200 won, bảng giá của Văn phòng quận Yeongdo, 12/2026) (6/2021) · Ảnh: Tổng cục Du lịch Hàn Quốc (PhoKo), Lee Beom-su (이범수) · KOGL loại 1" >}}
+{{< figure src="huinnyeoul-alley-white-houses.jpg" alt="Con ngõ hẹp ở Làng văn hóa Huinnyeoul với những ngôi nhà gạch trắng và chậu cây xếp dọc lối đi" caption="Ngõ trên đường Huinnyeoul-gil. Ngõ hẹp, ô tô không đi được, nên xe đỗ ở bãi công cộng trước đường dạo ven biển Jeoryeong phía dưới làng (10 phút 200 won, bảng giá của Văn phòng quận Yeongdo, kiểm tra tháng 12/2026) (6/2021) · Ảnh: Tổng cục Du lịch Hàn Quốc (PhoKo), Lee Beom-su (이범수) · KOGL loại 1" >}}
 
 ## Phí đỗ xe ở bãi công cộng trước đường dạo ven biển Jeoryeong
 
@@ -22,6 +22,8 @@ tags: ["đỗ xe làng văn hóa Huinnyeoul", "bãi đỗ xe làng văn hóa Hui
 | Giờ hoạt động | Ngày thường, thứ Bảy, ngày lễ 08:00–20:00 · Chủ nhật nghỉ |
 
 Mức phí này tính theo khu vực cấp 3 trong quy định về bãi đỗ xe của thành phố Busan và áp dụng cho xe con. Nếu tiền tính theo giờ vượt 4.700 won thì bãi cũng chỉ thu 4.700 won, nên từ khoảng bốn tiếng trở đi bạn có đỗ thêm cũng không tốn thêm. Đi một vòng quanh làng rồi ngồi cà phê thường mất hai ba tiếng, bạn cứ tính khoảng 3.000 won là vừa.
+
+Văn phòng quận Yeongdo cập nhật bảng giá này lần cuối vào ngày 14/8/2023, nên khi vào bãi bạn nhìn qua bảng giá ở cổng trước khi đỗ.
 
 ## Đoạn ven đường đỗ miễn phí vào cuối tuần và ngày lễ
 

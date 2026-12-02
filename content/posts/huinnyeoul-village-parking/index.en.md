@@ -8,7 +8,7 @@ tags: ["Huinnyeoul Culture Village parking", "Huinnyeoul Culture Village car par
 
 **Huinnyeoul Culture Village (흰여울문화마을) has no car park of its own. The closest one is the public car park in front of the Jeoryeong Coastal Walk (절영해안산책로), at 186-66 Yeongseon-dong 4-ga, Yeongdo-gu, Busan (부산 영도구 영선동4가 186-66). On the Yeongdo-gu Office fee table it costs ₩200 per 10 minutes and ₩4,700 a day at most.** On Saturdays, Sundays and public holidays, two stretches of street parking nearby are free during set hours. This was checked on December 2, 2026 against the Yeongdo Cultural Center and Yeongdo-gu Office pages.
 
-{{< figure src="huinnyeoul-alley-white-houses.jpg" alt="A narrow alley in Huinnyeoul Culture Village lined with white brick houses and flowerpots" caption="An alley on Huinnyeoul-gil. It is too narrow for cars, so you park at the public car park in front of the Jeoryeong Coastal Walk below the village (₩200 per 10 minutes, Yeongdo-gu Office fee table, December 2026) (June 2021) · Photo: Korea Tourism Organization (PhoKo), Lee Beom-su (이범수) · KOGL Type 1" >}}
+{{< figure src="huinnyeoul-alley-white-houses.jpg" alt="A narrow alley in Huinnyeoul Culture Village lined with white brick houses and flowerpots" caption="An alley on Huinnyeoul-gil. It is too narrow for cars, so you park at the public car park in front of the Jeoryeong Coastal Walk below the village (₩200 per 10 minutes, Yeongdo-gu Office fee table as checked in December 2026) (June 2021) · Photo: Korea Tourism Organization (PhoKo), Lee Beom-su (이범수) · KOGL Type 1" >}}
 
 ## Fees at the public car park in front of the Jeoryeong Coastal Walk
 
@@ -22,6 +22,8 @@ tags: ["Huinnyeoul Culture Village parking", "Huinnyeoul Culture Village car par
 | Hours | Weekdays, Saturdays and public holidays 08:00–20:00 · closed Sundays |
 
 The fee is the Grade 3 zone rate in Busan's parking ordinance, and it applies to passenger cars. Once the time-based charge goes over ₩4,700 you pay only ₩4,700, so from about four hours on the fee stops going up however long you stay. A lap of the village and a sit in a cafe usually comes to two or three hours, so reckon on around ₩3,000.
+
+Yeongdo-gu Office last updated this fee table on August 14, 2023, so glance at the rate board at the entrance when you pull in.
 
 ## Street parking that is free on weekends and public holidays
 
