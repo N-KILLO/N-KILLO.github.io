@@ -68,7 +68,7 @@ Lễ lên đèn ngày đầu tiên diễn ra ở suối Oncheoncheon trước Tr
 
 ## Chương trình tháng 12: Quảng trường Hoa Tuyết, xe đồ ăn, xe đạp
 
-Ngoài đèn ra, mọi chương trình có người vận hành đều diễn ra từ 18/12 đến 31/12.
+Ngoài đèn ra, lịch chương trình in trong tờ rơi chính thức là từ 18/12 đến 31/12.
 
 | Chương trình | Giờ | Địa điểm |
 |---|---|---|

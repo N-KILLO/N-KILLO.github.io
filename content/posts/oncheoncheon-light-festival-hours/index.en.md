@@ -25,9 +25,9 @@ The right-hand column is the end of civil twilight, when the last glow left afte
 
 The sun sets later as the festival goes on. On the last day, February 10, the lights have been on for a full hour before the sun goes down. If you're going in late January or February, have dinner first and head over around 18:30.
 
-## Program hours (December only)
+## December program hours
 
-The lights stay up until February 10, but the staffed programs only run from December 18 to December 31 (Dongnae-gu official leaflet).
+The lights stay up until February 10, and the program schedule in Dongnae-gu's official leaflet runs from December 18 to December 31.
 
 | Program | Time |
 |---|---|

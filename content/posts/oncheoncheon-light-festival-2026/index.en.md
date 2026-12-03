@@ -68,7 +68,7 @@ The lights actually come on at around 17:30. To see that moment, be in front of 
 
 ## December programs: Snowflake Plaza, food trucks and bikes
 
-Apart from the lights, every staffed program runs from December 18 to December 31.
+Apart from the lights, the program schedule in the official leaflet runs from December 18 to December 31.
 
 | Program | Time | Location |
 |---|---|---|

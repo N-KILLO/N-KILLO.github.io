@@ -25,9 +25,9 @@ Cột bên phải là giờ kết thúc hoàng hôn dân dụng. Đó là lúc c
 
 Càng về cuối lễ hội, mặt trời càng lặn muộn. Ngày cuối cùng 10/2, đèn bật được một tiếng rồi mặt trời mới lặn. Nếu bạn đi vào cuối tháng 1 hoặc tháng 2 thì cứ ăn tối trước rồi khoảng 18:30 hãy đến.
 
-## Giờ các chương trình chỉ có trong tháng 12
+## Giờ các chương trình tháng 12
 
-Đèn bật đến 10/2, nhưng các chương trình có người vận hành chỉ diễn ra từ 18/12 đến 31/12 (tờ rơi chính thức của quận Dongnae).
+Đèn bật đến 10/2, còn lịch chương trình in trong tờ rơi chính thức của quận Dongnae là từ 18/12 đến 31/12.
 
 | Chương trình | Giờ |
 |---|---|
