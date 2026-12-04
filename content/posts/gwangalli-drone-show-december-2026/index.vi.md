@@ -46,7 +46,7 @@ Thứ Năm 31/12 không phải thứ Bảy nhưng vẫn có một suất đặc 
 - Số suất: **1 suất** (không diễn hai lần như thường lệ)
 - Quy mô: suất đặc biệt **3.000 drone**, có laser show
 
-Suất thứ Bảy bình thường là 1.100 drone, nên lần này gần gấp ba. Chỉ có một suất, đến muộn là không còn suất sau. Show bắt đầu 23:50 thì lúc xem xong đã sang năm mới rồi. Bạn tính trước đường về rồi hãy đi. Về chuyến tàu điện ngầm cuối, hôm đó trước khi xuất phát bạn bấm vào 「광안역」 (ga Gwangan) trên Naver Map để xem giờ tàu. Nhẹ đầu nhất là đặt chỗ nghỉ trong tầm đi bộ đến Gwangalli.
+Suất thứ Bảy bình thường là 1.100 drone, nên lần này gần gấp ba. Chỉ có một suất, đến muộn là không còn suất sau. Show bắt đầu lúc 23:50 nên lúc về đã là đêm khuya. Bạn tính trước đường về rồi hãy đi. Về chuyến tàu điện ngầm cuối, hôm đó trước khi xuất phát bạn bấm vào 「광안역」 (ga Gwangan) trên Naver Map để xem giờ tàu. Nhẹ đầu nhất là đặt chỗ nghỉ trong tầm đi bộ đến Gwangalli.
 
 Nếu bạn định thức trắng đêm để đón luôn bình minh đầu năm thì ngày 1/1/2027 mặt trời ở Busan mọc lúc 07:32. Thông tin từng địa điểm mình viết ở bài [Điểm ngắm bình minh năm mới 2027 ở Busan]({{< relref "/posts/busan-new-year-sunrise-2027" >}}).
 
@@ -121,7 +121,7 @@ Ngày 25/12 là thứ Sáu nên không có suất diễn. Suất gần nhất l�
 Show có thể bị hủy hoặc lùi giờ. Có khi hôm trước hoặc ngay trong ngày mới quyết định, nên trước khi đi bạn xem mục thông báo trên trang web chính thức.
 
 ### Show kéo dài bao nhiêu phút?
-Mỗi suất khoảng 12 phút. Thứ Bảy diễn cùng một chương trình hai lần, lúc 19:00 và 21:00.
+Suất thứ Bảy thông thường dài khoảng 12 phút. Thứ Bảy diễn cùng một chương trình hai lần, lúc 19:00 và 21:00.
 
 ## Nguồn (kiểm tra ngày 5/12/2026)
 

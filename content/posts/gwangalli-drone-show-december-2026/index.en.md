@@ -46,7 +46,7 @@ Thursday, December 31 isn't a Saturday, but a special show is scheduled. The off
 - Number of shows: **one** (not the usual two)
 - Scale: a special show with **3,000 drones**, laser show included
 
-A regular Saturday show uses 1,100 drones, so this is nearly three times the size. There's only one, so if you're late there is no second show to catch. A 23:50 show ends in the new year, so decide how you're getting back before you go. For the last subway train, tap "광안역" (Gwangan Station) in Naver Map before you set out that day and check the timetable. The least stressful option is a hotel within walking distance of Gwangalli.
+A regular Saturday show uses 1,100 drones, so this is nearly three times the size. There's only one, so if you're late there is no second show to catch. It starts at 23:50, so you'll be heading home late at night. Decide how you're getting back before you go. For the last subway train, tap "광안역" (Gwangan Station) in Naver Map before you set out that day and check the timetable. The least stressful option is a hotel within walking distance of Gwangalli.
 
 If you plan to stay up for the first sunrise of the year, sunrise in Busan on January 1, 2027 is at 07:32. Spot-by-spot details are in the [2027 Busan New Year sunrise spots post]({{< relref "/posts/busan-new-year-sunrise-2027" >}}).
 
@@ -121,7 +121,7 @@ December 25 is a Friday, so there is no show. The closest one is "Santa and Frie
 It can be canceled or delayed. Sometimes that's decided the day before or on the day, so check the notice board on the official website before you leave.
 
 ### How long is the show?
-About 12 minutes each time. On Saturdays the same program runs twice, at 19:00 and 21:00.
+A regular Saturday show runs about 12 minutes. On Saturdays the same program runs twice, at 19:00 and 21:00.
 
 ## Sources (checked December 5, 2026)
 
