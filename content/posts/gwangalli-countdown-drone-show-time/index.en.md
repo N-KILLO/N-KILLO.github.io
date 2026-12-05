@@ -1,12 +1,12 @@
 ---
-title: "Gwangalli Countdown Drone Show 2026 (Dec 31): Starts 23:50, One Show Only, Last Subway to Haeundae 00:20"
+title: "Gwangalli Countdown Drone Show 2026 (Dec 31): Starts 23:50, One Show Only, Last Subway to Haeundae 00:20 on the Weekday Timetable"
 date: 2026-12-05T15:45:00+09:00
-description: "The Gwangalli countdown drone show on Thursday, Dec 31, 2026 starts at 23:50 and runs once, with 3,000 drones and lasers. Last trains from Gwangan Station: 23:42 toward Seomyeon, 00:20 toward Haeundae."
+description: "The Gwangalli countdown drone show on Thursday, Dec 31, 2026 starts at 23:50 and runs once, with 3,000 drones and lasers. On the weekday timetable, the last trains from Gwangan Station are 23:42 toward Seomyeon and 00:20 toward Haeundae. How to check for an extended-service notice, and how to get back in each direction."
 categories: ["Busan Festivals"]
 tags: ["Gwangalli countdown", "Gwangalli countdown drone show", "Gwangalli drone show December 31", "Gwangalli drone show time", "Gwangalli countdown time", "Gwangan Station last train", "Gwangalli M Drone Light Show", "Busan New Year countdown", "Busan New Year's Eve"]
 ---
 
-**The Gwangalli countdown drone show starts at 23:50 on Thursday, December 31, 2026, and there is only one show.** It has 3,000 drones plus a laser show. If you turn up at 19:00 or 21:00 like on a regular Saturday, nothing will be on. By 23:50 the subway from Gwangan Station (광안역) toward Seomyeon has already stopped running, too. The official poster and the Busan Transportation Corporation train timetable were checked on December 5, 2026.
+**The Gwangalli countdown drone show starts at 23:50 on Thursday, December 31, 2026, and there is only one show.** It has 3,000 drones plus a laser show. If you turn up at 19:00 or 21:00 like on a regular Saturday, nothing will be on. And on the weekday timetable, the last subway from Gwangan Station (광안역) toward Seomyeon leaves at 23:42, before the show starts. The official poster and the Busan Transportation Corporation train timetable were checked on December 5, 2026.
 
 {{< figure src="gwangan-bridge-night.jpg" alt="The towers and cables of Gwangan Bridge lit in blue over the sea at night, with the city lights on the far shore visible below" caption="Gwangan Bridge at night. The December 31 countdown drone show starts at 23:50 over the water in front of this bridge (official poster, December 2026) (May 2020) · Photo: Korea Tourism Organization PhotoKorea, Busan-Ulsan Branch, Weave Busan · KOGL Type 1" >}}
 
@@ -21,9 +21,9 @@ tags: ["Gwangalli countdown", "Gwangalli countdown drone show", "Gwangalli drone
 
 There's only one show, so if you miss it there is no later one to catch. There are no assigned seats, and you can see it from anywhere on Gwangalli Beach (광안리해수욕장). Be down on the sand by 23:20.
 
-## Last trains from Gwangan Station: the Seomyeon side stops before the show
+## Last trains from Gwangan Station: on the weekday timetable, the Seomyeon side stops before the show
 
-December 31 is a Thursday, so trains run on the weekday timetable. These are the last trains leaving Gwangan Station and Geumnyeonsan Station (금련산역).
+December 31 is a Thursday, so unless extended service is announced, trains run on the weekday timetable. On that timetable, these are the last trains leaving Gwangan Station and Geumnyeonsan Station (금련산역).
 
 | Direction | Last train, Gwangan Station | Last train, Geumnyeonsan Station |
 |---|---|---|
@@ -31,15 +31,15 @@ December 31 is a Thursday, so trains run on the weekday timetable. These are the
 | Toward Seomyeon (Hopo-bound, 호포행) | 23:42 | 23:43 |
 | Past Seomyeon to Yangsan (Yangsan-bound, 양산행) | 23:26 | 23:28 |
 
-Three Jangsan-bound trains are left at that point: 23:49, 00:03 and 00:20. If your hotel is around Haeundae or Centum City, you can make the 00:20 train. The walk from the beach to the station takes 10 minutes, so leave the sand by 00:05.
+Three Jangsan-bound trains are left at that point: 23:49, 00:03 and 00:20. If your hotel is around Haeundae or Centum City, 00:20 is your last train. If the show runs long, you may have to get up and leave before it ends. The walk from the beach to the station takes 10 minutes, so if that train is your target, leave the sand by 00:05.
 
-Seomyeon, Busan Station and Nampo-dong are a different story. The last train is at 23:42, so it leaves before the show even starts. If you're staying on that side, give up on getting back by subway. Taking a taxi, or booking somewhere within walking distance of Gwangalli for that one night, is the realistic choice.
+Seomyeon, Busan Station and Nampo-dong are a different story. The last train on the weekday timetable is at 23:42, so it leaves before the show even starts. If you're staying on that side, leave the subway out of your plan until extended service is announced. Plan on a taxi, or on booking somewhere within walking distance of Gwangalli for that one night.
 
 {{< figure src="gwangalli-beach-dusk.jpg" alt="Gwangalli Beach seen from above around sunset, with the sand, a beachfront road lined with car lights and high-rise apartments in the distance" caption="Gwangalli Beach and the beachfront road around sunset. It's a 10-minute walk from Gwangan Station Exit 3 to this beach (official website directions, December 2026) (May 2022) · Photo: Korea Tourism Organization PhotoKorea, Design Geulkkol · KOGL Type 1" >}}
 
 ## Can it be canceled?
 
-Yes. Drones have to fly, so rain or strong wind can get the show canceled or delayed the day before or even on the day. The Saturday, December 5 show was canceled the day before. Open the [notice board on the official website](https://www.gwangallimdrone.co.kr/notice) once before you head out on the evening of the 31st. If separate transport guidance for that day is posted, it will show up on the same board.
+Yes. Drones have to fly, so rain or strong wind can get the show canceled or delayed the day before or even on the day. The Saturday, December 5 show was canceled the day before. Open the [notice board on the official website](https://www.gwangallimdrone.co.kr/notice) once before you head out on the evening of the 31st. If a subway extension or traffic notice comes out for that day, it will show up on the same board too.
 
 ## Getting there
 

@@ -1,12 +1,12 @@
 ---
 title: "Drone show đếm ngược Gwangalli 2026 (31/12): Bắt đầu 23:50, chỉ 1 suất & giờ tàu điện cuối ở ga Gwangan – Kinh nghiệm đi xem"
 date: 2026-12-05T15:45:00+09:00
-description: "Drone show countdown Gwangalli thứ Năm 31/12/2026 bắt đầu 23:50, chỉ 1 suất, 3.000 drone kèm laser. Ga Gwangan: tàu cuối đi Seomyeon 23:42, đi Haeundae 00:20. Cách về theo từng hướng."
+description: "Drone show countdown Gwangalli thứ Năm 31/12/2026 bắt đầu 23:50, chỉ 1 suất, 3.000 drone kèm laser. Theo bảng giờ ngày thường, tàu cuối ở ga Gwangan đi Seomyeon 23:42, đi Haeundae 00:20. Cách xem thông báo tăng chuyến và cách về theo từng hướng."
 categories: ["Lễ hội Busan"]
 tags: ["countdown Gwangalli", "drone show countdown Gwangalli", "drone show Gwangalli 31/12", "giờ diễn drone show Gwangalli", "giờ countdown Gwangalli", "chuyến tàu cuối ga Gwangan", "Gwangalli M Drone Light Show", "đếm ngược năm mới Busan"]
 ---
 
-**Drone show đếm ngược ở Gwangalli bắt đầu lúc 23:50 thứ Năm 31/12/2026 và chỉ diễn đúng một suất.** Có 3.000 drone, kèm cả laser show. Nếu bạn đến lúc 19:00 hay 21:00 như các thứ Bảy bình thường thì sẽ không có gì để xem. Và vào giờ đó, tàu điện ngầm từ ga Gwangan (광안역) về hướng Seomyeon đã hết chuyến rồi. Mình kiểm tra poster chính thức và bảng giờ tàu của Tổng công ty Giao thông Busan vào ngày 5/12/2026.
+**Drone show đếm ngược ở Gwangalli bắt đầu lúc 23:50 thứ Năm 31/12/2026 và chỉ diễn đúng một suất.** Có 3.000 drone, kèm cả laser show. Nếu bạn đến lúc 19:00 hay 21:00 như các thứ Bảy bình thường thì sẽ không có gì để xem. Và theo bảng giờ ngày thường, chuyến tàu điện ngầm cuối từ ga Gwangan (광안역) về hướng Seomyeon là 23:42, tức rời ga trước khi show bắt đầu. Mình kiểm tra poster chính thức và bảng giờ tàu của Tổng công ty Giao thông Busan vào ngày 5/12/2026.
 
 {{< figure src="gwangan-bridge-night.jpg" alt="Trụ cầu và dây cáp cầu Gwangan sáng đèn xanh trên mặt biển đêm, phía dưới là ánh đèn khu trung tâm bên kia bờ" caption="Cầu Gwangan về đêm. Drone show countdown 31/12 bắt đầu lúc 23:50 trên mặt biển phía trước cây cầu này (poster chính thức, tháng 12/2026) (tháng 5/2020) · Ảnh: Tổng cục Du lịch Hàn Quốc (PhotoKorea), Chi nhánh Busan–Ulsan, Weave Busan · KOGL loại 1" >}}
 
@@ -21,9 +21,9 @@ tags: ["countdown Gwangalli", "drone show countdown Gwangalli", "drone show Gwan
 
 Chỉ có một suất nên lỡ là không còn suất sau. Không có chỗ ngồi riêng, bạn đứng ở đâu trên bãi biển Gwangalli (광안리해수욕장) cũng xem được. Bạn nên xuống bãi cát trước 23:20.
 
-## Chuyến tàu cuối ở ga Gwangan: hướng Seomyeon hết tàu trước giờ diễn
+## Chuyến tàu cuối ở ga Gwangan: theo bảng giờ ngày thường, hướng Seomyeon hết tàu trước giờ diễn
 
-Ngày 31/12 là thứ Năm nên tàu chạy theo bảng giờ ngày thường. Chuyến cuối cùng rời ga Gwangan và ga Geumnyeonsan (금련산역) như sau.
+Ngày 31/12 là thứ Năm, nên nếu không có thông báo tăng chuyến, kéo dài giờ chạy thì tàu chạy theo bảng giờ ngày thường. Theo bảng giờ ngày thường, chuyến cuối cùng rời ga Gwangan và ga Geumnyeonsan (금련산역) như sau.
 
 | Hướng | Chuyến cuối ở ga Gwangan | Chuyến cuối ở ga Geumnyeonsan |
 |---|---|---|
@@ -31,15 +31,15 @@ Ngày 31/12 là thứ Năm nên tàu chạy theo bảng giờ ngày thường. C
 | Hướng Seomyeon (tàu đi Hopo · 호포행) | 23:42 | 23:43 |
 | Qua Seomyeon đến tận Yangsan (tàu đi Yangsan · 양산행) | 23:26 | 23:28 |
 
-Tàu đi Jangsan còn ba chuyến: 23:49, 00:03 và 00:20. Nếu chỗ nghỉ của bạn ở phía Haeundae hay Centum City thì bạn kịp chuyến 00:20. Từ bãi biển đi bộ ra ga mất 10 phút, nên 00:05 là phải rời bãi cát.
+Tàu đi Jangsan còn ba chuyến: 23:49, 00:03 và 00:20. Nếu chỗ nghỉ của bạn ở phía Haeundae hay Centum City thì 00:20 là chuyến cuối. Nếu show kéo dài, có thể bạn phải đứng dậy về trước khi xem hết. Từ bãi biển đi bộ ra ga mất 10 phút, nên nếu nhắm chuyến này thì 00:05 bạn rời bãi cát nhé.
 
-Phía Seomyeon, ga Busan, Nampo-dong thì lại là chuyện khác. Chuyến cuối là 23:42, tức tàu đã chạy trước cả khi show bắt đầu. Nếu chỗ nghỉ của bạn ở phía này thì bỏ luôn ý định về bằng tàu điện ngầm. Thực tế nhất là đi taxi, hoặc riêng đêm đó nghỉ ở chỗ nào đi bộ được từ Gwangalli.
+Phía Seomyeon, ga Busan, Nampo-dong thì lại là chuyện khác. Chuyến cuối theo bảng giờ ngày thường là 23:42, tức tàu rời ga trước cả khi show bắt đầu. Nếu chỗ nghỉ của bạn ở phía này thì chừng nào chưa có thông báo kéo dài giờ chạy, bạn đừng tính tàu điện ngầm vào kế hoạch. Cứ lên kế hoạch đi taxi, hoặc riêng đêm đó nghỉ ở chỗ nào đi bộ được từ Gwangalli.
 
 {{< figure src="gwangalli-beach-dusk.jpg" alt="Bãi cát bãi biển Gwangalli nhìn từ trên cao lúc chạng vạng, con đường ven biển nối dài ánh đèn xe, xa xa là các tòa chung cư cao tầng" caption="Bãi biển Gwangalli và con đường ven biển lúc chạng vạng. Từ cửa ra số 3 ga Gwangan đi bộ đến bãi biển này mất 10 phút (mục Đường đi trên trang web chính thức, tháng 12/2026) (tháng 5/2022) · Ảnh: Tổng cục Du lịch Hàn Quốc (PhotoKorea), Design Geulkkol · KOGL loại 1" >}}
 
 ## Show có thể bị hủy không?
 
-Có. Đây là show drone nên nếu có mưa hoặc gió mạnh, show có thể bị hủy hoặc lùi giờ từ hôm trước hay ngay trong ngày. Suất thứ Bảy 5/12 cũng đã bị hủy từ hôm trước. Tối 31, trước khi ra khỏi nhà bạn mở [mục thông báo trên trang web chính thức](https://www.gwangallimdrone.co.kr/notice) xem một lần. Nếu có hướng dẫn giao thông riêng cho hôm đó thì cũng sẽ được đăng ở mục này.
+Có. Đây là show drone nên nếu có mưa hoặc gió mạnh, show có thể bị hủy hoặc lùi giờ từ hôm trước hay ngay trong ngày. Suất thứ Bảy 5/12 cũng đã bị hủy từ hôm trước. Tối 31, trước khi ra khỏi nhà bạn mở [mục thông báo trên trang web chính thức](https://www.gwangallimdrone.co.kr/notice) xem một lần. Nếu hôm đó có thông báo kéo dài giờ chạy tàu điện ngầm hay hướng dẫn giao thông thì cũng sẽ được đăng ở mục này.
 
 ## Cách đi
 
