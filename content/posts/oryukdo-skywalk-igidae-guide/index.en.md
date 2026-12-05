@@ -23,13 +23,13 @@ tags: ["Oryukdo Skywalk", "Oryukdo Skywalk entrance fee", "Oryukdo Skywalk hours
 | Subway + bus | Line 2, Kyungsung Univ.·Pukyong Nat'l Univ. Station, Exit 5 → bus 24, 27 or 131 |
 | Get off at | "Oryukdo Skywalk" (오륙도스카이워크) stop |
 | Parking | Public car park |
-| Enquiries | Haeparang Trail Tourist Information Center (해파랑길 관광안내소) 051-607-6395 |
+| Enquiries | 051-607-6395 (listed on the Nam-gu Office skywalk page) · 051-601-6395 (listed on the Haeparang Trail Tourist Information Center (해파랑길 관광안내소) page) |
 
 ## Oryukdo Skywalk entrance fee and hours
 
 There is no entrance fee. It is open 09:00–18:00 and you have to be in by 17:50. From June to September it stays open an hour longer, until 19:00. On the day of Seollal and the day of Chuseok it opens at noon.
 
-It has no regular closing days, but the weather can shut it. When it snows or rains, or the wind is strong, the glass floor gets slippery and they close the gate. It sits on a sea cliff, so the wind can be strong here on a day when the city centre is calm. If the sky is grey or it's windy, call the Haeparang Trail Tourist Information Center (051-607-6395) before you get on the bus. A wasted trip out here hurts.
+It has no regular closing days, but the weather can shut it. When it snows or rains, or the wind is strong, the glass floor gets slippery and they close the gate. It sits on a sea cliff, so the wind can be strong here on a day when the city centre is calm. If the sky is grey or it's windy, call the Haeparang Trail Tourist Information Center (051-607-6395) before you get on the bus. A wasted trip out here hurts. 051-607-6395 is the enquiry number on the Nam-gu Office page for the skywalk; the information center's own page lists 051-601-6395. If one doesn't pick up, try the other.
 
 In early December the sun sets in Busan at about 17:11 (Korea Astronomy and Space Science Institute). In winter that is before the 18:00 closing time, so **arrive before 4:30 p.m.** and you get both the bright sea and the sunset light.
 
@@ -112,7 +112,7 @@ You have to be in by 17:50 and it closes at 18:00. From June to September it is 
 
 ### Is it open on rainy days?
 
-It closes in snow or rain, or when the wind is strong. Ask the Haeparang Trail Tourist Information Center (051-607-6395) before you set off.
+It closes in snow or rain, or when the wind is strong. Ask the Haeparang Trail Tourist Information Center (051-607-6395) before you set off. That is the number on the Nam-gu Office skywalk page; the information center's own page lists 051-601-6395.
 
 ### How long does the Igidae Coastal Trail take?
 

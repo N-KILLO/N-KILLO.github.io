@@ -23,13 +23,13 @@ tags: ["Oryukdo Skywalk", "giá vé Oryukdo Skywalk", "giờ mở cửa Oryukdo 
 | Tàu điện ngầm + xe buýt | Tuyến 2, ga Kyungsung Univ.·Pukyong Nat'l Univ., cửa ra số 5 → xe 24·27·131 |
 | Trạm xuống | Trạm 「Oryukdo Skywalk (오륙도스카이워크)」 |
 | Đỗ xe | Bãi đỗ xe công cộng |
-| Liên hệ | Trung tâm thông tin du lịch Haeparang Trail (해파랑길 관광안내소) 051-607-6395 |
+| Liên hệ | 051-607-6395 (ghi trên trang skywalk của quận Nam-gu) · 051-601-6395 (ghi trên trang của Trung tâm thông tin du lịch Haeparang Trail (해파랑길 관광안내소)) |
 
 ## Vé vào cửa và giờ mở cửa Oryukdo Skywalk
 
 Không có vé vào cửa. Giờ mở cửa là 09:00–18:00 và bạn phải vào trước 17:50. Từ tháng 6 đến tháng 9, skywalk mở thêm một tiếng, đến 19:00. Đúng ngày Tết Âm lịch và Trung thu thì mở từ 12 giờ trưa.
 
-Skywalk không có ngày nghỉ cố định, nhưng thời tiết mới là thứ khó đoán. Khi có tuyết, mưa hoặc gió mạnh, sàn kính trơn nên skywalk đóng cửa. Đây là vách đá sát biển, nên có hôm trong phố bình thường mà riêng chỗ này gió vẫn mạnh. Hôm nào trời âm u hoặc có gió, trước khi lên xe buýt bạn gọi một cuộc tới Trung tâm thông tin du lịch Haeparang Trail (051-607-6395) rồi hẵng đi. Đi tới nơi mà phải quay về là tiếc nhất.
+Skywalk không có ngày nghỉ cố định, nhưng thời tiết mới là thứ khó đoán. Khi có tuyết, mưa hoặc gió mạnh, sàn kính trơn nên skywalk đóng cửa. Đây là vách đá sát biển, nên có hôm trong phố bình thường mà riêng chỗ này gió vẫn mạnh. Hôm nào trời âm u hoặc có gió, trước khi lên xe buýt bạn gọi một cuộc tới Trung tâm thông tin du lịch Haeparang Trail (051-607-6395) rồi hẵng đi. Đi tới nơi mà phải quay về là tiếc nhất. 051-607-6395 là số liên hệ ghi trên trang Oryukdo Skywalk của quận Nam-gu, còn trang riêng của trung tâm thông tin ghi 051-601-6395. Số này không bắt máy thì bạn gọi số kia.
 
 Đầu tháng 12 ở Busan mặt trời lặn khoảng 17:11 (theo Viện Thiên văn và Khoa học Vũ trụ Hàn Quốc). Mùa đông mặt trời lặn trước giờ đóng cửa 18:00, nên **tới nơi trước 4 giờ 30 chiều** là bạn ngắm được cả biển lúc còn sáng lẫn ánh hoàng hôn.
 
@@ -109,7 +109,7 @@ Không. Vào cửa miễn phí.
 Bạn phải vào trước 17:50, và skywalk đóng cửa lúc 18:00. Tháng 6–9 mở đến 19:00.
 
 ### Ngày mưa có mở không?
-Có tuyết, mưa hoặc gió mạnh thì đóng cửa. Trước khi đi bạn hỏi Trung tâm thông tin du lịch Haeparang Trail (051-607-6395).
+Có tuyết, mưa hoặc gió mạnh thì đóng cửa. Trước khi đi bạn hỏi Trung tâm thông tin du lịch Haeparang Trail (051-607-6395). Đây là số trên trang skywalk của quận Nam-gu; trang của trung tâm thông tin ghi 051-601-6395.
 
 ### Đi đường ven biển Igidae mất bao lâu?
 Từ Dongsaengmal đến Oryukdo dài 4,7 km, mất khoảng 2 tiếng 30 phút. Không thu vé và lúc nào cũng mở.
