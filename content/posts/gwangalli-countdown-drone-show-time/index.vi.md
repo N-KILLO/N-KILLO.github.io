@@ -39,7 +39,7 @@ Phía Seomyeon, ga Busan, Nampo-dong thì lại là chuyện khác. Chuyến cu�
 
 ## Show có thể bị hủy không?
 
-Có. Đây là show drone nên nếu có mưa hoặc gió mạnh, show có thể bị hủy hoặc lùi giờ từ hôm trước hay ngay trong ngày. Suất thứ Bảy 5/12 cũng đã bị hủy từ hôm trước. Tối 31, trước khi ra khỏi nhà bạn mở [mục thông báo trên trang web chính thức](https://www.gwangallimdrone.co.kr/notice) xem một lần. Nếu hôm đó có thông báo kéo dài giờ chạy tàu điện ngầm hay hướng dẫn giao thông thì cũng sẽ được đăng ở mục này.
+Có. Đây là show drone nên nếu có mưa hoặc gió mạnh, show có thể bị hủy hoặc lùi giờ từ hôm trước hay ngay trong ngày. Suất thứ Bảy 5/12 cũng đã bị hủy từ hôm trước. Tối 31, trước khi ra khỏi nhà bạn mở [mục thông báo trên trang web chính thức](https://www.gwangallimdrone.co.kr/notice) xem một lần. Còn tàu điện ngầm có kéo dài giờ chạy hay không thì bạn xem mục thông báo trên [trang web của Tổng công ty Giao thông Busan](https://www.humetro.busan.kr/).
 
 ## Cách đi
 

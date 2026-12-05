@@ -39,7 +39,7 @@ Seomyeon, Busan Station and Nampo-dong are a different story. The last train on 
 
 ## Can it be canceled?
 
-Yes. Drones have to fly, so rain or strong wind can get the show canceled or delayed the day before or even on the day. The Saturday, December 5 show was canceled the day before. Open the [notice board on the official website](https://www.gwangallimdrone.co.kr/notice) once before you head out on the evening of the 31st. If a subway extension or traffic notice comes out for that day, it will show up on the same board too.
+Yes. Drones have to fly, so rain or strong wind can get the show canceled or delayed the day before or even on the day. The Saturday, December 5 show was canceled the day before. Open the [notice board on the official website](https://www.gwangallimdrone.co.kr/notice) once before you head out on the evening of the 31st. To see whether the subway will run later that night, check the notices on the [Busan Transportation Corporation website](https://www.humetro.busan.kr/).
 
 ## Getting there
 
