@@ -36,7 +36,7 @@ Once you know your travel dates, you know where you can go.
 | Feb 1 – Feb 10 | Oncheoncheon, Seomyeon |
 | Feb 11 – Feb 14 | Seomyeon |
 
-Through Christmas week and the New Year holidays (December 18 to January 10), all five are lit. If you come after mid-January, the two by the sea are already over. To see the lights on the beach at Haeundae, plan your trip for before January 10.
+Through Christmas week and the New Year holidays (December 18 to January 10), all five are lit. If you come after mid-January, the two by the sea are already over. To see the lights on the beach at Haeundae, plan your trip for by January 10, 2027.
 
 ## If you only pick one, go by where you're staying
 

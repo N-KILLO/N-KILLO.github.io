@@ -36,7 +36,7 @@ Chỉ cần biết ngày đi là bạn biết ngay mình xem được những đ
 | 1/2 – 10/2 | Oncheoncheon, Seomyeon |
 | 11/2 – 14/2 | Seomyeon |
 
-Tuần Giáng sinh và dịp cuối năm, đầu năm (18/12–10/1) thì cả năm nơi đều bật đèn. Ngược lại, nếu bạn đến sau giữa tháng 1 thì hai nơi ven biển đã kết thúc. Muốn xem đèn trên biển Haeundae thì bạn xếp lịch trước ngày 10/1 nhé.
+Tuần Giáng sinh và dịp cuối năm, đầu năm (18/12–10/1) thì cả năm nơi đều bật đèn. Ngược lại, nếu bạn đến sau giữa tháng 1 thì hai nơi ven biển đã kết thúc. Muốn xem đèn trên biển Haeundae thì bạn xếp lịch muộn nhất là ngày 10/1 nhé.
 
 ## Nếu chỉ chọn một nơi theo chỗ bạn ở
 
