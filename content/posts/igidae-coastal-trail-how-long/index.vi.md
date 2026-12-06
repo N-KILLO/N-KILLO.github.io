@@ -6,7 +6,7 @@ categories: ["Điểm đến Busan"]
 tags: ["đường ven biển Igidae", "đường ven biển Igidae đi mất bao lâu", "lộ trình đường ven biển Igidae", "cách đi đường ven biển Igidae", "Igidae", "đài quan sát Dongsaengmal", "Oryukdo Skywalk", "trekking Busan"]
 ---
 
-**Đường ven biển Igidae (이기대 해안산책로) đi từ Dongsaengmal (동생말) đến bến tàu Oryukdo (오륙도 선착장) dài 4,7 km, đi hết thì mất khoảng 2 tiếng 30 phút.** Không thu vé và cũng không có giờ đóng cửa. Bạn xuất phát từ phía Dongsaengmal nhìn ra cầu Gwangan (광안대교) hay từ phía Oryukdo Skywalk (오륙도 스카이워크) đều được, nhưng tháng 12 mặt trời lặn khoảng 17:11 nên **muộn nhất bạn phải bắt đầu đi trước 2 giờ chiều**. Thông tin lấy từ cổng du lịch chính thức của thành phố Busan là Visit Busan và trang của Ủy ban quận Nam-gu, kiểm tra ngày 06/12/2026.
+**Đường ven biển Igidae (이기대 해안산책로) đi từ Dongsaengmal (동생말) đến bến tàu Oryukdo (오륙도 선착장) dài 4,7 km, đi hết thì mất khoảng 2 tiếng 30 phút.** Không thu vé và cũng không có giờ đóng cửa. Bạn xuất phát từ phía Dongsaengmal nhìn ra cầu Gwangan (광안대교) hay từ phía Oryukdo Skywalk (오륙도 스카이워크) đều được, nhưng tháng 12 mặt trời lặn khoảng 17:11 nên **bạn nên xuất phát trước 14:00 nếu đi từ Dongsaengmal, trước 14:30 nếu đi từ Oryukdo**. Thông tin lấy từ cổng du lịch chính thức của thành phố Busan là Visit Busan và trang của Ủy ban quận Nam-gu, kiểm tra ngày 06/12/2026.
 
 {{< figure src="igidae-cliff-trail-bridges.jpg" alt="Đường ven biển Igidae với cầu treo và bậc thang gỗ nối nhau men theo lưng chừng vách đá ven biển phủ rừng" caption="Đường ven biển Igidae với cầu treo và bậc thang nối nhau men theo lưng chừng vách đá. Cả đường dài 4,7 km, đi khoảng 2 tiếng 30 phút (Visit Busan, thông tin 12/2026) (06/2022) · Ảnh: Tổng cục Du lịch Hàn Quốc (PhoKo), Song Jae-geun · KOGL loại 1" >}}
 
