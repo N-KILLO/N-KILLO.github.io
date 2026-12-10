@@ -57,8 +57,8 @@ Giờ mở cửa thay đổi theo ngày. Sáng hôm đi, bạn mở [trang giờ
 | Chiều cao | Quy định |
 |---|---|
 | Dưới 85 cm | Không được đi |
-| 85 – 110 cm | Đi cùng người giám hộ (từ đủ 19 tuổi), vé đi kèm 15.000 won |
-| 110 – 120 cm | Từ đủ 6 tuổi thì được tự lái một mình, đi chung bằng vé đi kèm cũng được |
+| Từ 85 cm đến dưới 110 cm | Đi cùng người giám hộ (từ đủ 19 tuổi), vé đi kèm 15.000 won |
+| Từ 110 cm đến dưới 120 cm | Từ đủ 6 tuổi thì được tự lái một mình, đi chung bằng vé đi kèm cũng được |
 | Từ 120 cm | Tự lái một mình, mua vé như người lớn |
 
 Số lượt của vé đi kèm tính theo vé của người giám hộ. Người giám hộ mua vé 5 lượt thì bé cũng được đi cùng 5 lượt. Với người từ 18 tuổi trở xuống, người giám hộ từ đủ 19 tuổi phải viết giấy đồng ý tham gia ngay tại chỗ.

@@ -57,8 +57,8 @@ Opening hours change by date. On the morning you go, open the [official opening 
 | Height | Riding |
 |---|---|
 | Under 85 cm | Can't ride |
-| 85 - 110 cm | With a guardian (aged 19 or over), tandem ticket 15,000 won |
-| 110 - 120 cm | Can ride alone if aged 6 or older; riding together on a tandem ticket is also fine |
+| 85 cm to under 110 cm | With a guardian (aged 19 or over), tandem ticket 15,000 won |
+| 110 cm to under 120 cm | Can ride alone if aged 6 or older; riding together on a tandem ticket is also fine |
 | 120 cm or more | Rides alone, same ticket as an adult |
 
 The number of rides on a tandem ticket follows the guardian's ticket. If the guardian has a 5-ride ticket, the child rides along all 5 times. Anyone aged 18 or under needs a guardian aged 19 or over to fill in a riding consent form on site.

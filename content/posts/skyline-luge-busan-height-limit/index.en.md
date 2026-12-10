@@ -15,8 +15,8 @@ tags: ["Busan luge height limit", "Skyline Luge Busan", "Busan luge age limit", 
 | Child's height | Can they ride? | Ticket |
 |---|---|---|
 | Under 85 cm | No | None |
-| 85 - 110 cm | With a guardian | Child tandem ticket, 15,000 won |
-| 110 - 120 cm | Alone if age 6 or older; riding together is also fine | Regular ticket if alone, tandem ticket if together |
+| 85 cm to under 110 cm | With a guardian | Child tandem ticket, 15,000 won |
+| 110 cm to under 120 cm | Alone if age 6 or older; riding together is also fine | Regular ticket if alone, tandem ticket if together |
 | 120 cm or more | Alone | Regular ticket (3 rides from 36,000 won) |
 
 The guardian who takes the child has to be 19 or older. A middle-school brother can't take his little sibling down.

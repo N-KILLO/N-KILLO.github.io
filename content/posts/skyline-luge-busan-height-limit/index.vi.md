@@ -15,8 +15,8 @@ tags: ["giới hạn chiều cao luge Busan", "Skyline Luge Busan", "giới hạ
 | Chiều cao của bé | Có đi được không? | Vé |
 |---|---|---|
 | Dưới 85 cm | Không được đi | Không có |
-| 85 – 110 cm | Đi cùng người giám hộ | Vé trẻ em đi kèm 15.000 won |
-| 110 – 120 cm | Từ 6 tuổi thì được tự lái một mình, đi chung cũng được | Tự lái thì vé thường, đi chung thì vé đi kèm |
+| Từ 85 cm đến dưới 110 cm | Đi cùng người giám hộ | Vé trẻ em đi kèm 15.000 won |
+| Từ 110 cm đến dưới 120 cm | Từ 6 tuổi thì được tự lái một mình, đi chung cũng được | Tự lái thì vé thường, đi chung thì vé đi kèm |
 | Từ 120 cm | Tự lái một mình | Vé thường (3 lượt từ 36.000 won) |
 
 Người giám hộ chở bé phải từ 19 tuổi trở lên. Anh trai đang học cấp hai chở em thì không được.
