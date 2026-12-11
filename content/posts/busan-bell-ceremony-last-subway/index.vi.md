@@ -6,13 +6,13 @@ categories: ["Di chuyển ở Busan"]
 tags: ["chuyến cuối lễ đánh chuông Busan", "tàu điện ngầm lễ đánh chuông Busan", "chuyến cuối ga Nampo", "tàu điện ngầm Busan ngày 31/12", "tàu điện ngầm Busan chạy thêm giờ", "lễ đánh Chuông Thị dân", "lễ đánh chuông công viên Yongdusan", "đón năm mới ở Busan"]
 ---
 
-**Năm ngoái thì có. Sau lễ đánh chuông, chuyến cuối ở ga Nampo (남포역) của tàu điện ngầm tuyến 1 được lùi đến 01:36 với hướng Nopo (노포) và 02:06 với hướng Dadaepo (다대포).** Ngày thường chuyến cuối hướng Nopo là 23:45, hướng Dadaepo là 00:16, nên nếu không chạy thêm giờ thì lúc 0 giờ chuông vang, tàu hướng Nopo đã hết. Giờ chạy thêm của năm nay (đêm 31/12/2026) được thông báo sát ngày diễn ra. Mình đã kiểm tra mục thông báo của Ban Tổ chức Lễ hội Busan (부산축제조직위원회) ngày 11/12/2026.
+**Năm ngoái thì có. Sau lễ đánh chuông, chuyến cuối ở ga Nampo (남포역) của tàu điện ngầm tuyến 1 được lùi đến 01:36 với hướng Nopo (노포) và 02:06 với hướng Dadaepo (다대포).** Theo thông báo đó (30/12/2025), chuyến cuối trước khi chạy thêm giờ là 23:45 hướng Nopo và 00:16 hướng Dadaepo, nên nếu không chạy thêm giờ thì lúc 0 giờ chuông vang, tàu hướng Nopo đã hết. Giờ chạy thêm của năm nay (đêm 31/12/2026) được thông báo sát ngày diễn ra. Mình đã kiểm tra mục thông báo của Ban Tổ chức Lễ hội Busan (부산축제조직위원회) ngày 11/12/2026.
 
 {{< figure src="nampo-yongdusan-aerial-dusk.jpg" alt="Khu phố Nampo-dong nhìn từ trên cao lúc chạng vạng, ở giữa là ngọn đồi phủ cây của công viên Yongdusan và tháp Busan, phía sau là cảng Busan và cây cầu" caption="Nampo-dong và công viên Yongdusan (ngọn đồi phủ cây ở giữa) nhìn từ trên cao. Hôm lễ đánh chuông năm ngoái, chuyến cuối hướng Nopo ở ga Nampo được lùi từ 23:45 sang 01:36 (thông báo của Ban Tổ chức Lễ hội Busan ngày 30/12/2025) (tháng 9/2024) · Ảnh: Tổng cục Du lịch Hàn Quốc (PhotoKorea), Lee Byeong-hyeon (이병현) · KOGL loại 1" >}}
 
 ## Giờ chuyến cuối chạy thêm ở ga Nampo năm ngoái
 
-| Hướng | Chuyến cuối ngày thường | Hôm sự kiện năm ngoái |
+| Hướng | Chuyến cuối trước khi chạy thêm giờ (thông báo 30/12/2025) | Hôm sự kiện năm ngoái |
 |---|---|---|
 | Tuyến 1 hướng Nopo (phía ga Busan (부산역), Seomyeon (서면), Dongnae (동래)) | 23:45 | **01:36** |
 | Tuyến 1 hướng Dadaepo (phía Jagalchi (자갈치), Hadan (하단)) | 00:16 | **02:06** |
@@ -22,11 +22,11 @@ Tính ra cả hai hướng đều được kéo dài khoảng 1 tiếng 50 phút
 
 ## Giờ năm nay khi nào có?
 
-Năm ngoái, thông báo chạy thêm giờ được đăng ngày 30/12, tức một ngày trước sự kiện. Năm nay, khoảng ngày 30/12 bạn cũng mở [mục thông báo lễ đánh chuông](https://www.bfo.or.kr/bbs/board.php?bo_table=bell_notice) ra xem nhé. Nếu bạn lên lịch trước khi có thông báo thì cứ lấy chuyến cuối ngày thường (hướng Nopo 23:45, hướng Dadaepo 00:16) làm mốc cho chắc.
+Năm ngoái, thông báo chạy thêm giờ được đăng ngày 30/12, tức một ngày trước sự kiện. Năm nay, khoảng ngày 30/12 bạn cũng mở [mục thông báo lễ đánh chuông](https://www.bfo.or.kr/bbs/board.php?bo_table=bell_notice) ra xem nhé. Nếu bạn lên lịch trước khi có thông báo thì mở [bảng giờ tàu của Tổng công ty Giao thông Busan](https://www.humetro.busan.kr/homepage/default/stationtime/page/list.do?menu_no=1001010301), tìm chuyến cuối ở ga Nampo cho ngày 31/12 (thứ Năm, xem bảng ngày thường) và lấy giờ đó làm mốc. 23:45 và 00:16 trong bảng trên là giờ ghi trong thông báo năm ngoái.
 
 ## Chỗ ở hướng nào thì đi tàu nào?
 
-- **Chỗ ở phía ga Busan, Seomyeon, Dongnae:** bạn đi tàu hướng Nopo. Ngày thường chuyến cuối là 23:45, nên đây là hướng nhất định phải xem thông báo chạy thêm giờ.
+- **Chỗ ở phía ga Busan, Seomyeon, Dongnae:** bạn đi tàu hướng Nopo. Theo thông báo năm ngoái, chuyến cuối trước khi chạy thêm giờ là 23:45, nên đây là hướng nhất định phải xem thông báo chạy thêm giờ.
 - **Chỗ ở phía Jagalchi, Toseong (토성), Hadan:** bạn đi tàu hướng Dadaepo. Ngày thường cũng có tàu đến 00:16.
 - **Chỗ ở phía Haeundae, Gwangalli:** bạn đi tàu hướng Nopo rồi đổi sang tuyến 2 ở ga Seomyeon. Phần chạy thêm giờ ghi trong thông báo năm ngoái là tuyến 1 và 6 tuyến xe buýt. Nếu định đi tiếp tuyến 2 thì bạn xem thêm thông báo trên [trang web của Tổng công ty Giao thông Busan (부산교통공사)](https://www.humetro.busan.kr/) và để riêng một khoản tiền taxi.
 
@@ -45,4 +45,5 @@ Ngày, giới hạn vào cửa và chỗ đỗ xe mình đã viết ở bài [T�
 - [Ban Tổ chức Lễ hội Busan: Thông báo giao thông công cộng chạy thêm giờ, 「Lễ đánh Chuông Thị dân Busan 2026」](https://www.bfo.or.kr/bell_notice/3) (thông báo ngày 30/12/2025, số liệu của năm ngoái)
 - [Ban Tổ chức Lễ hội Busan: Mục thông báo lễ đánh chuông](https://www.bfo.or.kr/bbs/board.php?bo_table=bell_notice) · [Tổng quan sự kiện 2027](https://www.bfo.or.kr/bbs/content.php?co_id=bell_overview) · [Thông báo tuyển tình nguyện viên](https://www.bfo.or.kr/bell_notice/5)
 - [Tổng công ty Quản lý Cơ sở vật chất Busan, công viên Yongdusan: Thang cuốn](https://www.bisco.or.kr/yongdusanpark/sub/sub02/sub02_3/) · [Đường đến công viên](https://www.bisco.or.kr/yongdusanpark/sub/sub01/sub01_3/) (kiểm tra ngày 9/12/2026)
+- [Bảng giờ tàu của Tổng công ty Giao thông Busan (để tra chuyến cuối ga Nampo ngày 31/12)](https://www.humetro.busan.kr/homepage/default/stationtime/page/list.do?menu_no=1001010301)
 - Ảnh: Tổng cục Du lịch Hàn Quốc (PhotoKorea) (KOGL loại 1)
