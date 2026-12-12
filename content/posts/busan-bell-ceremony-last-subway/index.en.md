@@ -27,7 +27,7 @@ Last year's extended service notice went up on December 30, the day before the e
 ## Which train do I take for where I'm staying?
 
 - **Staying near Busan Station (부산역), Seomyeon (서면) or Dongnae (동래):** take the Nopo-bound train. Going by last year's notice, its last departure before the extension was 23:45, so this is the direction where you really need to read the extension notice.
-- **Staying near Jagalchi (자갈치), Toseong (토성) or Hadan (하단):** take the Dadaepo-bound train. It runs until 00:16 even on a normal night.
+- **Staying near Jagalchi (자갈치), Toseong (토성) or Hadan (하단):** take the Dadaepo-bound train. The December 30, 2025 notice listed its pre-extension last train as 00:16. Check this year's last train in the Busan Transportation Corporation timetable.
 - **Staying in Haeundae or Gwangalli:** take the Nopo-bound train and change to Line 2 at Seomyeon Station. The extension in last year's notice covered Line 1 and the 6 bus routes. If you're counting on a Line 2 connection, check the notices on the [Busan Transportation Corporation website](https://www.humetro.busan.kr/) as well, and set aside money for a taxi.
 
 {{< figure src="busan-tower-from-below.jpg" alt="The white Busan Tower seen from below between trees under a blue sky" caption="Busan Tower seen from Yongdusan Park. The park escalator only goes up, so on the way down you walk 194 steps (Busan Infrastructure Corporation, December 2026) (September 2024) · Photo: Korea Tourism Organization PhotoKorea, Lee Byeong-hyeon (이병현) · KOGL Type 1" >}}

@@ -27,7 +27,7 @@ Năm ngoái, thông báo chạy thêm giờ được đăng ngày 30/12, tức m
 ## Chỗ ở hướng nào thì đi tàu nào?
 
 - **Chỗ ở phía ga Busan, Seomyeon, Dongnae:** bạn đi tàu hướng Nopo. Theo thông báo năm ngoái, chuyến cuối trước khi chạy thêm giờ là 23:45, nên đây là hướng nhất định phải xem thông báo chạy thêm giờ.
-- **Chỗ ở phía Jagalchi, Toseong (토성), Hadan:** bạn đi tàu hướng Dadaepo. Ngày thường cũng có tàu đến 00:16.
+- **Chỗ ở phía Jagalchi, Toseong (토성), Hadan:** bạn đi tàu hướng Dadaepo. Thông báo ngày 30/12/2025 ghi chuyến cuối trước khi chạy thêm giờ là 00:16. Giờ chuyến cuối năm nay bạn xem ở bảng giờ tàu của Tổng công ty Giao thông Busan.
 - **Chỗ ở phía Haeundae, Gwangalli:** bạn đi tàu hướng Nopo rồi đổi sang tuyến 2 ở ga Seomyeon. Phần chạy thêm giờ ghi trong thông báo năm ngoái là tuyến 1 và 6 tuyến xe buýt. Nếu định đi tiếp tuyến 2 thì bạn xem thêm thông báo trên [trang web của Tổng công ty Giao thông Busan (부산교통공사)](https://www.humetro.busan.kr/) và để riêng một khoản tiền taxi.
 
 {{< figure src="busan-tower-from-below.jpg" alt="Tháp Busan màu trắng nhìn từ dưới lên qua tán cây, dưới bầu trời xanh" caption="Tháp Busan nhìn từ công viên Yongdusan. Thang cuốn của công viên chỉ có chiều đi lên, nên lúc xuống bạn đi bộ 194 bậc thang (thông tin của Tổng công ty Quản lý Cơ sở vật chất Busan, tháng 12/2026) (tháng 9/2024) · Ảnh: Tổng cục Du lịch Hàn Quốc (PhotoKorea), Lee Byeong-hyeon (이병현) · KOGL loại 1" >}}
