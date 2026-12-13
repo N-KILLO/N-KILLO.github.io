@@ -18,26 +18,35 @@
       e.hidden = false;
     }
   }
+  // 같은 글을 WINDOW_HOURS 안에 이미 보냈으면 false. 기록은 서버가 성공 응답을 준 뒤 mark()로 남긴다.
   function gate(p) {
-    var k = "views:" + p, now = Date.now();
     try {
-      var t = Number(localStorage.getItem(k)) || 0;
-      if (now - t < WINDOW_HOURS * 3600000) return false;
-      localStorage.setItem(k, String(now));
+      var t = Number(localStorage.getItem("views:" + p)) || 0;
+      if (Date.now() - t < WINDOW_HOURS * 3600000) return false;
+    } catch (_) { /* 저장소 막힌 환경: 서버 쪽 중복 제외만 적용 */ }
+    return true;
+  }
+  function mark(p) {
+    var now = Date.now();
+    try {
+      localStorage.setItem("views:" + p, String(now));
       // 오래된 기록 정리
       for (var i = localStorage.length - 1; i >= 0; i--) {
         var key = localStorage.key(i);
         if (key && key.indexOf("views:") === 0 && now - (Number(localStorage.getItem(key)) || 0) > 7 * 86400000) localStorage.removeItem(key);
       }
-    } catch (_) { /* 저장소 막힌 환경: 서버 쪽 중복 제외만 적용 */ }
-    return true;
+    } catch (_) {}
   }
 
   var hit = b.getAttribute("data-views-hit"), first;
   if (hit && gate(hit)) {
     first = fetch(api + "/hit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ p: hit }), keepalive: true })
-      .then(function (r) { return r.json(); })
-      .then(function (j) { var m = {}; if (j && j.count != null) m[hit] = j.count; return m; })
+      .then(function (r) { if (!r.ok) throw new Error("hit " + r.status); return r.json(); })
+      .then(function (j) {
+        var m = {};
+        if (j && typeof j.count === "number") { mark(hit); m[hit] = j.count; } // 성공했을 때만 8시간 기록 (실패하면 다음 방문에 다시 시도)
+        return m;
+      })
       .catch(function () { return {}; });
   } else {
     first = Promise.resolve({});
