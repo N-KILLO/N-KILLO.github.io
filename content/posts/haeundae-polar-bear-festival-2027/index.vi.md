@@ -70,7 +70,7 @@ Số lượng còn lại giảm riêng theo từng cỡ áo. Bạn muốn cỡ n
 |---|---|---|
 | DIVE EVENT cá nhân | 1 người đi một mình | Thanh toán là xong |
 | DIVE EVENT nhóm | Từ 2 người (gia đình, bạn bè, cặp đôi, câu lạc bộ, không giới hạn thành phần) | Thanh toán là xong |
-| Bơi đồng hành 1 km | Nhóm từ 5 người thuộc câu lạc bộ, đã có kinh nghiệm bơi open water | Phải được duyệt |
+| Bơi đồng hành 1 km | Nhóm từ 5 người thuộc câu lạc bộ, đã có kinh nghiệm bơi open water (câu lạc bộ lần đầu tham gia và cá nhân phải được hiệp hội duyệt trước) | Phải được duyệt |
 | Starter Challenge (300 m) | Thành viên câu lạc bộ bơi, đã từng bơi biển | Phải được duyệt, 100 người |
 
 Người tham gia phổ thông và khách du lịch không bơi riêng thì chọn **DIVE EVENT**. Đi một mình thì đăng ký ở trang cá nhân, từ hai người thì ở trang nhóm. Trong phần đối tượng tham gia trên trang chính thức có cả khách du lịch và người nước ngoài.

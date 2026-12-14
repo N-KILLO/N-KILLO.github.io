@@ -70,7 +70,7 @@ Stock runs down separately for each T-shirt size. If you want a particular size,
 |---|---|---|
 | DIVE EVENT individual | One person joining alone | Confirmed once you pay |
 | DIVE EVENT group | Two or more people (family, friends, couples, clubs, any mix) | Confirmed once you pay |
-| 1 km Group Swim | Groups of five or more from a club with open-water experience | Approval required |
+| 1 km Group Swim | Groups of five or more from a club with open-water experience (first-time clubs and individuals need advance approval from the association) | Approval required |
 | Starter Challenge (300 m) | Swimming club members with sea-swimming experience | Approval required, 100 people |
 
 General participants and travelers who aren't doing a separate swim belong in the **DIVE EVENT**. Sign up on the individual page if you're alone and on the group page if there are two or more of you. Tourists and foreigners are on the official website's list of who can take part.
