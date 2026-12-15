@@ -89,7 +89,7 @@ The **Planetarium (천체투영관)** is a 40-minute show where constellations a
 | 5 | 15:00–15:40 | Polaris 2 (폴라리스2) |
 | 6 | 16:30–17:10 | Grandpa and Zoe (그랜파 앤 조이) |
 
-This is the lineup posted on the museum's website as of July 14, 2026. By the difficulty levels the museum gives each film, shows 1 and 4 suit preschoolers and lower elementary grades, and shows 2 and 6 suit upper elementary grades and older.
+This is the lineup posted on the museum's website as of July 14, 2026. By the difficulty levels the museum gives each film, shows 1 and 4 suit preschoolers and lower elementary grades, and show 6 suits upper elementary, middle and high school students.
 
 The **Observatory (천체관측소, 4th floor of the main building)** holds daytime sessions four times a day (11:00, 13:00, 14:00 and 15:00), where you look at the sun through telescopes. A session is 40 minutes and ₩3,000, and it's only for children in the first grade of elementary school and older (the museum lists this as born in 2018 or earlier). It takes 20 people on weekdays and 30 on weekends, public holidays and school breaks. The night session for stargazing (₩6,000, 90 minutes) runs every Friday and Sunday and takes online bookings only.
 

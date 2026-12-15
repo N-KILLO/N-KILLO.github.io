@@ -89,7 +89,7 @@ Vào muộn thì giờ kết thúc vẫn vậy, nên bạn vào đúng lúc su�
 | Suất 5 | 15:00–15:40 | Polaris 2 (폴라리스2) |
 | Suất 6 | 16:30–17:10 | Grandpa & Zoe (그랜파 앤 조이) |
 
-Đây là lịch chiếu đăng trên trang web của bảo tàng, tính đến ngày 14/7/2026. Theo độ khó bảo tàng tự xếp, trẻ mầm non và học sinh đầu cấp tiểu học hợp với suất 1 và suất 4, còn từ cuối cấp tiểu học trở lên hợp với suất 2 và suất 6.
+Đây là lịch chiếu đăng trên trang web của bảo tàng, tính đến ngày 14/7/2026. Theo độ khó bảo tàng tự xếp, trẻ mầm non và học sinh đầu cấp tiểu học hợp với suất 1 và suất 4, còn học sinh cuối cấp tiểu học, trung học cơ sở và trung học phổ thông hợp với suất 6.
 
 **Đài quan sát thiên văn (천체관측소, tầng 4 tòa nhà chính)** mỗi ngày có bốn suất quan sát ban ngày (11:00, 13:00, 14:00, 15:00), ngắm Mặt Trời qua kính thiên văn. Mỗi suất 40 phút, giá 3.000 won, chỉ dành cho học sinh từ lớp 1 tiểu học trở lên (bảo tàng ghi là sinh từ năm 2018 trở về trước). Số người tối đa là 20 vào ngày thường, 30 vào cuối tuần, ngày lễ và kỳ nghỉ của học sinh. Suất quan sát ban đêm để ngắm sao (6.000 won, 90 phút) mở vào thứ Sáu và Chủ nhật hằng tuần, chỉ nhận đặt trước trên mạng.
 
