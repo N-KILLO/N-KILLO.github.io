@@ -78,14 +78,14 @@ Hai điểm có thu vé cộng lại 6.000 won. Thêm 16.800 won xe khứ hồi 
 
 ## Đi lại ở Gyeongju bằng xe buýt số 10
 
-Xe số 10 chạy từ bến xe, qua trung tâm và khu nghỉ dưỡng Bomun, rồi quay đầu ở Bulguksa.
+Xe số 10 xuất phát từ bãi đỗ xe công cộng Hwangnidan-gil (황리단길공영주차장), qua bến xe, trung tâm và khu nghỉ dưỡng Bomun, rồi quay đầu ở Bulguksa.
 
-- Chuyến đầu từ bến 06:00, chuyến cuối 21:40, khoảng 20 phút một chuyến
+- Từ bãi xe Hwangnidan-gil: chuyến đầu 06:00, chuyến cuối 21:10, mỗi ngày 28 chuyến. Chuyến cuối từ Bulguksa về là 21:40
 - Từ bến đến Bulguksa 35–45 phút, xuống xe đi bộ 3–5 phút
 - Daereungwon, Cheomseongdae, cung Donggung: xuống trạm Trung tâm hành chính Wolseong-dong (월성동주민센터), đi bộ 5–10 phút
 - Người lớn 1.500 won, dùng thẻ giao thông 1.450 won
 
-Hai xe cùng số thì không được giảm giá chuyển xe. Xuống xe số 10 rồi lên lại xe số 10 là trả tiền lần nữa. Từ Bulguksa về trung tâm còn có xe số 11, xe nào đến trước thì đi xe đó.
+Hai xe cùng số thì không được giảm giá chuyển xe. Xuống xe số 10 rồi lên lại xe số 10 là trả tiền lần nữa. Xe số 11 chạy ngược chiều cũng đến Bulguksa, xe nào đến trước thì đi xe đó. So sánh hai xe có trong [bài xe buýt từ bến Gyeongju đến Bulguksa]({{< relref "/posts/gyeongju-terminal-to-bulguksa-bus" >}}).
 
 ## Cách đi
 

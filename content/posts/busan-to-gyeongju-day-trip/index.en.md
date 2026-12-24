@@ -78,14 +78,14 @@ With small children or older parents, drop Bulguksa. The other sights sit close 
 
 ## Getting around Gyeongju on bus 10
 
-Bus 10 starts at the terminal, runs through the center and the Bomun resort area, and turns around at Bulguksa.
+Bus 10 starts at the Hwangnidan-gil public parking lot (황리단길공영주차장), runs past the terminal, the center and the Bomun resort area, and turns around at Bulguksa.
 
-- First bus from the terminal 06:00, last 21:40, about every 20 minutes
+- First bus from the Hwangnidan-gil lot 06:00, last 21:10, 28 buses a day. The last one back from Bulguksa is 21:40
 - Terminal to Bulguksa: 35-45 minutes, then a 3-5 minute walk
 - Daereungwon, Cheomseongdae, Donggung Palace: get off at Wolseong-dong Community Center (월성동주민센터) and walk 5-10 minutes
 - Adult fare 1,500 won, or 1,450 won with a transit card
 
-There's no transfer discount between two buses with the same number, so getting off bus 10 and back onto another bus 10 costs a full fare. Bus 11 also links Bulguksa and the city, so take whichever comes first on the way back.
+There's no transfer discount between two buses with the same number, so getting off bus 10 and back onto another bus 10 costs a full fare. Bus 11 runs the same loop the other way, so take whichever comes first. I compare the two in [bus 10 or 11 to Bulguksa]({{< relref "/posts/gyeongju-terminal-to-bulguksa-bus" >}}).
 
 ## How to get there
 
