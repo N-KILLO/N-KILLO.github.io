@@ -1,7 +1,7 @@
 ---
 title: "Chợ đêm Bupyeong Kkangtong mở đến mấy giờ? 19:30–24:00 mỗi ngày, thứ Hai vẫn mở, chỉ nghỉ dịp Tết – Kinh nghiệm 2026"
 date: 2026-12-21T20:30:00+09:00
-description: "Chợ đêm Bupyeong Kkangtong ở Busan mở mỗi ngày kể cả thứ Hai, từ 19:30 đến 24:00, chỉ nghỉ dịp Tết Seollal và Chuseok. Chợ ban ngày đóng khoảng 20:00, muốn xem cả hai thì đến tầm 19 giờ, muốn ăn quầy đêm thì vào trước 22 giờ."
+description: "Chợ đêm Bupyeong Kkangtong ở Busan mở mỗi ngày kể cả thứ Hai, từ 19:30 đến 24:00, chỉ nghỉ những dịp lễ lớn như Seollal và Chuseok. Chợ ban ngày đóng khoảng 20:00, muốn xem cả hai thì đến tầm 19 giờ, muốn ăn quầy đêm thì vào trước 22 giờ."
 categories: ["Điểm đến Busan"]
 tags: ["giờ mở cửa chợ đêm Bupyeong Kkangtong", "chợ đêm Bupyeong Kkangtong mấy giờ đóng", "chợ đêm Bupyeong Kkangtong thứ Hai", "chợ Bupyeong Kkangtong Tết", "chợ đêm Busan", "chợ đêm Nampo-dong"]
 ---

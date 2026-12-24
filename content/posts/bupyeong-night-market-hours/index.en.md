@@ -1,7 +1,7 @@
 ---
 title: "What Time Does Bupyeong Kkangtong Night Market Close? 19:30–24:00 Daily, Open Mondays, Closed Only on Major Holidays"
 date: 2026-12-21T20:30:00+09:00
-description: "Busan's Bupyeong Kkangtong Night Market opens every day, Mondays included, from 19:30 to 24:00 and closes only for Seollal and Chuseok. The day market shuts around 20:00, so arrive near 19:00 to see both, and before 22:00 for the food stalls."
+description: "Busan's Bupyeong Kkangtong Night Market opens every day, Mondays included, from 19:30 to 24:00 and closes only on major holidays such as Seollal and Chuseok. The day market shuts around 20:00, so arrive near 19:00 to see both, and before 22:00 for the food stalls."
 categories: ["Busan Attractions"]
 tags: ["Bupyeong Kkangtong Night Market hours", "Bupyeong Kkangtong Night Market closing time", "Bupyeong Kkangtong Night Market Monday", "Bupyeong Kkangtong Market holiday", "Busan night market", "Nampo-dong night market"]
 ---
