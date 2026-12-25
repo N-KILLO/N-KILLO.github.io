@@ -8,7 +8,7 @@ tags: ["釜山ARTE MUSEUM要多久", "釜山ARTE MUSEUM", "ARTE MUSEUM釜山开�
 
 **ARTE MUSEUM釜山（아르떼뮤지엄 부산）慢慢看大约要90分钟。晚上去的话，18:30之前进场。** 最晚19:00还能入场，但20:00就关门，踩着点进去只能看60分钟。最舒服的是刚开门的10:00，或者人潮过去之后的18:00。
 
-{{< figure src="yeongdo-bridge-seaside.jpg" alt="从海面方向看红色的影岛大桥，后面是高楼" caption="通往影岛的影岛大桥（영도대교）。在桥边的车站坐17路或186路，下车后步行3分钟到ARTE MUSEUM（2026年12月Visit Busan信息）（2023年9月拍摄）· 图片：韩国观光公社 PhoKo，신민선 · 公共著作权第1类型（KOGL Type 1）" >}}
+{{< figure src="yeongdo-bridge-seaside.jpg" alt="从海面方向看红色的影岛大桥，后面是高楼" caption="通往影岛的影岛大桥（영도대교）。在桥边的车站坐17路或186路，下车后步行3分钟到ARTE MUSEUM（2026年12月Visit Busan信息）（2023年9月拍摄）· 图片：韩国观光公社 PhotoKorea，신민선 · 公共著作权第1类型（KOGL Type 1）" >}}
 
 ## 几点进场，几点看完？
 
@@ -42,7 +42,7 @@ tags: ["釜山ARTE MUSEUM要多久", "釜山ARTE MUSEUM", "ARTE MUSEUM釜山开�
 
 日落前先逛[白色浅滩文化村]({{< relref "/posts/huinnyeoul-culture-village-guide" >}})（흰여울문화마을），18:00进场，19:30左右出来。按出生年份划分的票价和坐车地点，写在[ARTE MUSEUM釜山攻略]({{< relref "/posts/arte-museum-busan-guide" >}})里。
 
-{{< figure src="cheonghak-observatory-dusk.jpg" alt="日落后亮起灯的青鹤配水池展望台，远处是影岛市区和釜山港" caption="傍晚的影岛青鹤配水池展望台（청학배수지전망대）。18:00进ARTE MUSEUM，19:30左右出来，还能去看夜景（按2026年12月官网开放时间计算）（2021年11月拍摄）· 图片：韩国观光公社 PhoKo，두드림 · 公共著作权第1类型（KOGL Type 1）" >}}
+{{< figure src="cheonghak-observatory-dusk.jpg" alt="日落后亮起灯的青鹤配水池展望台，远处是影岛市区和釜山港" caption="傍晚的影岛青鹤配水池展望台（청학배수지전망대）。18:00进ARTE MUSEUM，19:30左右出来，还能去看夜景（按2026年12月官网开放时间计算）（2021年11月拍摄）· 图片：韩国观光公社 PhotoKorea，두드림 · 公共著作权第1类型（KOGL Type 1）" >}}
 
 {{< maps places="아르떼뮤지엄 부산|ARTE MUSEUM釜山（아르떼뮤지엄 부산）; 청학배수지전망대|青鹤配水池展望台（청학배수지전망대）" >}}
 
@@ -51,4 +51,4 @@ tags: ["釜山ARTE MUSEUM要多久", "釜山ARTE MUSEUM", "ARTE MUSEUM釜山开�
 - [ARTE MUSEUM釜山常见问题](https://kr.artemuseum.com/faq-busan)（参观时间、拥挤时段、最晚入场，韩语）· [开放时间和票价](https://kr.artemuseum.com/busan)（韩语）
 - [Visit Busan：ARTE MUSEUM釜山](https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=2091&lang_cd=ko)（作品、公交，韩语）
 - [Visit Busan Pass：Arte Museum Busan](https://www.visitbusanpass.com/attractions/_detail?id=GO0000001236)（停车）
-- 图片：韩国观光公社 PhoKo（KOGL Type 1）
+- 图片：韩国观光公社 PhotoKorea（KOGL Type 1）
