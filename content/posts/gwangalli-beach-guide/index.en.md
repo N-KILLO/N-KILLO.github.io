@@ -6,7 +6,7 @@ categories: ["Busan Attractions"]
 tags: ["Gwangalli Beach", "Gwangan Bridge", "Gwangalli night view", "How to get to Gwangalli", "Geumnyeonsan Station", "Millak Raw Fish Town", "Millak Waterfront Park", "Busan in winter"]
 ---
 
-**Gwangalli Beach (광안리해수욕장) is free and never closes. The nearest subway stop is Geumnyeonsan Station (금련산역) on Line 2: take Exit 3 and walk 5 minutes.** In winter, arrive around sunset and stay until at least 18:00, when the light art along the promenade switches on. Parking costs 300 won per 10 minutes on weekdays; the lot right by the sand goes up to 500 won on weekends and public holidays. I checked prices and times on December 26, 2026.
+**Gwangalli Beach (광안리해수욕장) is free and open year-round. The nearest subway stop is Geumnyeonsan Station (금련산역) on Line 2: take Exit 3 and walk 5 minutes.** In winter, arrive around sunset and stay until at least 18:00, when the light art along the promenade switches on. Parking costs 300 won per 10 minutes on weekdays; the lot right by the sand goes up to 500 won on weekends and public holidays. I checked prices and times on December 26, 2026.
 
 {{< figure src="gwangan-bridge-purple-night.jpg" alt="Gwangan Bridge lit up under a purple night sky, with long reflections on the water and high-rises on the left" caption="Gwangan Bridge (광안대교) at night. The light art on Gwangalli Beach comes on from 18:00 in winter, November to March (Suyeong-gu Office, checked December 2026) (2020) · Photo: Korea Tourism Organization PhotoKorea, 부산관광공사 · KOGL Type 1" >}}
 
