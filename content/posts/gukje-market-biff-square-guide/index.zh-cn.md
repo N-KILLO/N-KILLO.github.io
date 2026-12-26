@@ -32,7 +32,7 @@ tags: ["国际市场", "BIFF广场", "国际市场营业时间", "国际市场�
 
 ## 国际市场看什么？
 
-朝鲜战争之后，美军物资和各种货品涌进当时的临时首都釜山，慢慢形成了这个市场。它的旧名叫“도떼기시장”（Dottegi市场）。韩国人到现在还会用“像Dottegi市场一样”来形容又挤又吵的地方。
+市场始于1945年光复之后，当时人们在这里买卖日本人撤离时留下的东西，以及海外归来的同胞带回的物品。朝鲜战争期间，避难的人在这里做起生意，美军物资也流了进来，市场越做越大。它最初叫“도떼기시장”（Dottegi市场）。韩国人到现在还会用“像Dottegi市场一样”来形容又挤又吵的地方。
 
 {{< figure src="gukje-market-entrance.jpg" alt="挂着韩文“国际市场”大招牌的楼，下面是黄色遮阳棚，行人正往店铺巷子里走" caption="国际市场入口，认准韩文招牌국제시장。札嘎其站7号出口步行7分钟，周日休息（Visit Busan，2026年12月核实）（2020年拍摄）· 图片：韩国观光公社 PhotoKorea，釜山观光公社 · 公共著作权第1类型（KOGL Type 1）" >}}
 
@@ -112,5 +112,5 @@ tags: ["国际市场", "BIFF广场", "国际市场营业时间", "国际市场�
 
 - Visit Busan（韩文）：[国际市场](https://www.visitbusan.net/index.do?menuCd=DOM_000000201003001000&uc_seq=399&lang_cd=ko) · [釜山街头小吃](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202003001000&uc_seq=324&lang_cd=ko) · [南浦洞漫步](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202002001000&uc_seq=464&lang_cd=ko) · [宝水洞书店街](https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=272&lang_cd=ko)
 - 釜山中区厅：[BIFF广场](https://www.bsjunggu.go.kr/board/view.junggu?boardId=LIFE&menuCd=DOM_000000201001000000&nowPage=1&dataSid=56000) · [半日路线](https://www.bsjunggu.go.kr/tour/index.junggu?menuCd=DOM_000000202002002001)
-- 韩国观光公社：[国际市场小吃巷](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e) · [BIFF广场](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
+- 韩国观光公社：[国际市场](https://access.visitkorea.or.kr/ms/detail.do?cotId=b26b8175-7953-4512-9f52-89299eded395) · [国际市场小吃巷](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e) · [BIFF广场](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
 - 图片：韩国观光公社 PhotoKorea（公共著作权第1类型）

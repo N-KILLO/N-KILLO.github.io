@@ -32,7 +32,7 @@ tags: ["国際市場", "BIFF広場", "国際市場 営業時間", "国際市場 
 
 ## 国際市場の見どころ
 
-朝鮮戦争のあと、臨時首都だった釜山に米軍の物資やあらゆる品が集まり、この市場ができました。昔の名前はトッテギ市場（도떼기시장）。韓国では今も、ごった返した場所を「トッテギ市場みたい」と言います。
+始まりは1945年の解放直後。引き揚げる日本人が残した品や、海外から戻った同胞が持ち帰った品を売り買いする場でした。朝鮮戦争で避難民が商売を始め、米軍の物資も入ってきて、市場は大きくなります。最初の名前はトッテギ市場（도떼기시장）。韓国では今も、ごった返した場所を「トッテギ市場みたい」と言います。
 
 {{< figure src="gukje-market-entrance.jpg" alt="国際市場とハングルで書かれた大きな看板の下に黄色いテントが張られ、店が並ぶ路地へ人が歩いていく" caption="ハングルで국제시장（国際市場）と書かれた入口。チャガルチ駅7番出口から徒歩7分、日曜定休（ビジット釜山、2026年12月確認）（2020年撮影）・写真：韓国観光公社 フォトコリア、釜山観光公社・公共ヌリ第1類型" >}}
 
@@ -112,5 +112,5 @@ tags: ["国際市場", "BIFF広場", "国際市場 営業時間", "国際市場 
 
 - ビジット釜山（韓国語）：[国際市場](https://www.visitbusan.net/index.do?menuCd=DOM_000000201003001000&uc_seq=399&lang_cd=ko)、[釜山の屋台グルメ](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202003001000&uc_seq=324&lang_cd=ko)、[南浦洞の歩き方](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202002001000&uc_seq=464&lang_cd=ko)、[宝水洞の古本屋通り](https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=272&lang_cd=ko)
 - 釜山 中区庁：[BIFF広場](https://www.bsjunggu.go.kr/board/view.junggu?boardId=LIFE&menuCd=DOM_000000201001000000&nowPage=1&dataSid=56000)、[半日コース](https://www.bsjunggu.go.kr/tour/index.junggu?menuCd=DOM_000000202002002001)
-- 韓国観光公社：[国際市場モクチャ横丁](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e)、[BIFF広場](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
+- 韓国観光公社：[国際市場](https://access.visitkorea.or.kr/ms/detail.do?cotId=b26b8175-7953-4512-9f52-89299eded395)、[国際市場モクチャ横丁](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e)、[BIFF広場](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
 - 写真：韓国観光公社 フォトコリア（公共ヌリ第1類型）

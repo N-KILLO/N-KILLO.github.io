@@ -32,7 +32,7 @@ On other days, get into the market by 18:00. The official closing time is 20:00,
 
 ## What is there to see at Gukje Market?
 
-The market grew up after the Korean War, when US military supplies and all sorts of goods poured into Busan, then the wartime capital. Its old name was Dottegi Market (도떼기시장). Koreans still say a crowded, noisy place is "like Dottegi Market."
+The market began right after liberation in 1945, as a place to trade goods left behind by departing Japanese residents and brought home by Koreans returning from abroad. It grew with the Korean War, when refugees set up as traders and US military supplies came in. Its first name was Dottegi Market (도떼기시장). Koreans still say a crowded, noisy place is "like Dottegi Market."
 
 {{< figure src="gukje-market-entrance.jpg" alt="Building with a large Korean sign reading Gukje Market, a yellow awning below it and shoppers walking into the alley" caption="An entrance to Gukje Market, with the name in big Korean letters: 국제시장. It's 7 minutes on foot from Jagalchi Station Exit 7 and closed on Sundays (Visit Busan, checked December 2026) (2020) · Photo: Korea Tourism Organization PhotoKorea, Busan Tourism Organization · KOGL Type 1" >}}
 
@@ -112,5 +112,5 @@ Allow two hours with snacks. The Jung-gu Office's highlights route, which adds J
 
 - Visit Busan (Korean): [Gukje Market](https://www.visitbusan.net/index.do?menuCd=DOM_000000201003001000&uc_seq=399&lang_cd=ko) · [Busan street food](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202003001000&uc_seq=324&lang_cd=ko) · [Nampo-dong walk](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202002001000&uc_seq=464&lang_cd=ko) · [Bosu-dong Book Street](https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=272&lang_cd=ko)
 - Busan Jung-gu Office: [BIFF Square](https://www.bsjunggu.go.kr/board/view.junggu?boardId=LIFE&menuCd=DOM_000000201001000000&nowPage=1&dataSid=56000) · [Half-day route](https://www.bsjunggu.go.kr/tour/index.junggu?menuCd=DOM_000000202002002001)
-- Korea Tourism Organization: [Gukje Market Food Alley](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e) · [BIFF Square](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
+- Korea Tourism Organization: [Gukje Market](https://access.visitkorea.or.kr/ms/detail.do?cotId=b26b8175-7953-4512-9f52-89299eded395) · [Gukje Market Food Alley](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e) · [BIFF Square](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
 - Photos: Korea Tourism Organization PhotoKorea (KOGL Type 1)

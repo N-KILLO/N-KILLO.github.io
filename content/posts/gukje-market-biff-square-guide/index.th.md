@@ -36,7 +36,7 @@ tags: ["ตลาด Gukje", "BIFF Square", "ตลาด Gukje เวลาเ�
 
 ## ตลาด Gukje มีอะไรดู?
 
-หลังสงครามเกาหลี ของใช้ทหารอเมริกันและสินค้าสารพัดไหลเข้ามาที่ปูซาน ซึ่งตอนนั้นเป็นเมืองหลวงชั่วคราว จึงเกิดเป็นตลาดนี้ ชื่อเดิมคือตลาด Dottegi (도떼기시장) ทุกวันนี้คนเกาหลียังพูดว่า "เหมือนตลาด Dottegi" เวลาเจอที่ที่คนแน่นและเสียงดัง
+ตลาดนี้เริ่มขึ้นหลังเกาหลีได้รับอิสรภาพในปี 1945 เป็นที่ซื้อขายของที่คนญี่ปุ่นทิ้งไว้ตอนกลับประเทศ และของที่คนเกาหลีนำกลับมาจากต่างแดน พอถึงช่วงสงครามเกาหลี ผู้ลี้ภัยมาค้าขายที่นี่ และมีของใช้ทหารอเมริกันเข้ามา ตลาดจึงโตขึ้นมาก ชื่อแรกคือตลาด Dottegi (도떼기시장) ทุกวันนี้คนเกาหลียังพูดว่า "เหมือนตลาด Dottegi" เวลาเจอที่ที่คนแน่นและเสียงดัง
 
 {{< figure src="gukje-market-entrance.jpg" alt="ตึกที่มีป้ายตัวอักษรเกาหลีขนาดใหญ่เขียนว่าตลาดกุกเจ ข้างล่างมีผ้าใบสีเหลืองและคนกำลังเดินเข้าซอยร้านค้า" caption="ทางเข้าตลาด Gukje มองหาป้ายภาษาเกาหลี 국제시장 เดิน 7 นาทีจากสถานีจากัลชี ทางออก 7 หยุดวันอาทิตย์ (Visit Busan ตรวจสอบธันวาคม 2026) (ถ่ายปี 2020) · ภาพ: องค์การส่งเสริมการท่องเที่ยวเกาหลี (PhotoKorea), องค์การการท่องเที่ยวปูซาน · KOGL ประเภท 1" >}}
 
@@ -116,5 +116,5 @@ tags: ["ตลาด Gukje", "BIFF Square", "ตลาด Gukje เวลาเ�
 
 - Visit Busan (ภาษาเกาหลี): [ตลาด Gukje](https://www.visitbusan.net/index.do?menuCd=DOM_000000201003001000&uc_seq=399&lang_cd=ko) · [ของกินริมทางปูซาน](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202003001000&uc_seq=324&lang_cd=ko) · [เดินเที่ยว Nampo-dong](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202002001000&uc_seq=464&lang_cd=ko) · [ถนนหนังสือ Bosu-dong](https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=272&lang_cd=ko)
 - สำนักงานเขต Jung-gu ปูซาน: [BIFF Square](https://www.bsjunggu.go.kr/board/view.junggu?boardId=LIFE&menuCd=DOM_000000201001000000&nowPage=1&dataSid=56000) · [เส้นทางครึ่งวัน](https://www.bsjunggu.go.kr/tour/index.junggu?menuCd=DOM_000000202002002001)
-- องค์การส่งเสริมการท่องเที่ยวเกาหลี: [ซอยของกินตลาด Gukje](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e) · [BIFF Square](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
+- องค์การส่งเสริมการท่องเที่ยวเกาหลี: [ตลาด Gukje](https://access.visitkorea.or.kr/ms/detail.do?cotId=b26b8175-7953-4512-9f52-89299eded395) · [ซอยของกินตลาด Gukje](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e) · [BIFF Square](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
 - ภาพ: องค์การส่งเสริมการท่องเที่ยวเกาหลี (PhotoKorea) (KOGL ประเภท 1)

@@ -32,7 +32,7 @@ Những ngày khác, bạn nên vào chợ trước 18:00. Giờ đóng cửa ch
 
 ## Chợ Gukje có gì để xem?
 
-Sau chiến tranh Triều Tiên, hàng quân dụng Mỹ và đủ loại hàng hóa đổ về Busan, khi đó là thủ đô tạm thời, và khu chợ hình thành từ đấy. Tên cũ của chợ là Dottegi (도떼기시장). Đến giờ người Hàn vẫn nói "như chợ Dottegi" khi gặp chỗ đông đúc, ồn ào.
+Chợ bắt đầu ngay sau khi Hàn Quốc được giải phóng năm 1945, là nơi mua bán đồ người Nhật để lại khi rút về nước và đồ kiều bào mang về từ nước ngoài. Đến thời chiến tranh Triều Tiên, người tị nạn ra đây buôn bán, hàng quân dụng Mỹ cũng đổ vào và chợ lớn hẳn lên. Tên đầu tiên của chợ là Dottegi (도떼기시장). Đến giờ người Hàn vẫn nói "như chợ Dottegi" khi gặp chỗ đông đúc, ồn ào.
 
 {{< figure src="gukje-market-entrance.jpg" alt="Tòa nhà treo biển chữ Hàn lớn ghi chợ Gukje, bên dưới là mái bạt vàng và người đi vào ngõ cửa hàng" caption="Một lối vào chợ Gukje, bạn tìm biển chữ Hàn 국제시장. Đi bộ 7 phút từ cửa ra 7 ga Jagalchi, nghỉ Chủ nhật (Visit Busan, kiểm tra tháng 12/2026) (năm 2020) · Ảnh: Tổng cục Du lịch Hàn Quốc (PhotoKorea), Tổng cục Du lịch Busan · KOGL loại 1" >}}
 
@@ -112,5 +112,5 @@ Tính cả ăn vặt, bạn nên dành hai tiếng. Lộ trình điểm chính c
 
 - Visit Busan (tiếng Hàn): [Chợ Gukje](https://www.visitbusan.net/index.do?menuCd=DOM_000000201003001000&uc_seq=399&lang_cd=ko) · [Món đường phố Busan](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202003001000&uc_seq=324&lang_cd=ko) · [Dạo Nampo-dong](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202002001000&uc_seq=464&lang_cd=ko) · [Phố sách Bosu-dong](https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=272&lang_cd=ko)
 - Văn phòng quận Jung-gu Busan: [Quảng trường BIFF](https://www.bsjunggu.go.kr/board/view.junggu?boardId=LIFE&menuCd=DOM_000000201001000000&nowPage=1&dataSid=56000) · [Lộ trình nửa ngày](https://www.bsjunggu.go.kr/tour/index.junggu?menuCd=DOM_000000202002002001)
-- Tổng cục Du lịch Hàn Quốc: [Phố ăn vặt chợ Gukje](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e) · [Quảng trường BIFF](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
+- Tổng cục Du lịch Hàn Quốc: [Chợ Gukje](https://access.visitkorea.or.kr/ms/detail.do?cotId=b26b8175-7953-4512-9f52-89299eded395) · [Phố ăn vặt chợ Gukje](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e) · [Quảng trường BIFF](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
 - Ảnh: Tổng cục Du lịch Hàn Quốc (PhotoKorea) (KOGL loại 1)

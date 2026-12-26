@@ -32,7 +32,7 @@ tags: ["국제시장", "BIFF광장", "국제시장 영업시간", "국제시장 
 
 ## 국제시장에서 뭘 봐요?
 
-한국전쟁 이후 미군 군수품과 온갖 물건이 피란수도 부산으로 모이면서 생긴 시장입니다. 옛 이름이 **도떼기시장**이에요. 북적거리는 곳을 두고 "도떼기시장 같다"고 하는 말이 여기서 나왔습니다.
+1945년 광복 직후, 일본인들이 떠나며 남긴 물건과 해외에서 돌아온 동포들이 가져온 물건을 사고팔던 장터에서 시작했습니다. 한국전쟁 때 피란민들이 장사에 나서고 미군 물자까지 들어오면서 크게 커졌어요. 처음 이름이 **도떼기시장**이에요. 북적거리는 곳을 두고 "도떼기시장 같다"고 하는 말이 여기서 나왔습니다.
 
 {{< figure src="gukje-market-entrance.jpg" alt="국제시장 글자 간판이 걸린 건물 아래 노란 천막과 그 안쪽으로 이어지는 상점 골목, 지나가는 사람들" caption="간판이 크게 걸린 국제시장 입구. 자갈치역 7번 출구에서 걸어서 7분, 일요일 휴무(비짓부산, 2026년 12월 확인) (촬영 2020) · 사진: 한국관광공사 포토코리아, 부산관광공사 · 공공누리 제1유형" >}}
 
@@ -112,5 +112,5 @@ tags: ["국제시장", "BIFF광장", "국제시장 영업시간", "국제시장 
 
 - 비짓부산: [국제시장](https://www.visitbusan.net/index.do?menuCd=DOM_000000201003001000&uc_seq=399&lang_cd=ko) · [부산 길거리 음식](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202003001000&uc_seq=324&lang_cd=ko) · [남포동 체류기](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202002001000&uc_seq=464&lang_cd=ko) · [보수동책방골목](https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=272&lang_cd=ko)
 - 부산 중구청: [BIFF광장](https://www.bsjunggu.go.kr/board/view.junggu?boardId=LIFE&menuCd=DOM_000000201001000000&nowPage=1&dataSid=56000) · [반나절 코스](https://www.bsjunggu.go.kr/tour/index.junggu?menuCd=DOM_000000202002002001)
-- 한국관광공사: [국제시장 먹자골목](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e) · [BIFF 광장](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
+- 한국관광공사: [국제시장](https://access.visitkorea.or.kr/ms/detail.do?cotId=b26b8175-7953-4512-9f52-89299eded395) · [국제시장 먹자골목](https://access.visitkorea.or.kr/ms/detail.do?cotId=706f4750-9b43-4b5f-98b4-990b046e341e) · [BIFF 광장](https://access.visitkorea.or.kr/ms/detail.do?cotId=7b4d6b05-d55e-41c8-b4a7-0befc2f5a069)
 - 사진: 한국관광공사 포토코리아 (공공누리 제1유형)
