@@ -80,7 +80,7 @@ Hiện có 2.341 người yên nghỉ tại đây. Nhiều nhất là Anh với 
 
 ## Lịch trình nửa ngày cùng Bảo tàng Busan
 
-Bảo tàng Busan (부산박물관) nằm trên cùng con đường và nhận khách đến 17:00. Công viên ngừng nhận khách sớm hơn 15 phút, nên bạn đi công viên trước.
+Bảo tàng Busan (부산박물관) nằm trên cùng con đường và nhận khách đến 17:00. Từ tháng 10 đến tháng 4, công viên ngừng nhận khách lúc 16:45, sớm hơn 15 phút, nên bạn đi công viên trước. Từ tháng 5 đến tháng 9, công viên nhận khách đến 17:45, bạn có thể xem bảo tàng trước.
 
 1. **14:00** Công viên Tưởng niệm Liên Hợp Quốc, bắt đầu bằng phim ở Nhà tưởng niệm
 2. **15:30** Bảo tàng Busan (miễn phí, mở đến 18:00)

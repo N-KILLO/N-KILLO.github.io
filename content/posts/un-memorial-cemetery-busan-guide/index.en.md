@@ -80,7 +80,7 @@ The cemetery holds 2,341 graves. The UK has the most with 892, followed by Türk
 
 ## A half-day plan with Busan Museum
 
-Busan Museum (부산박물관) is on the same road and lets people in until 17:00. The cemetery stops entry 15 minutes earlier, so see it first.
+Busan Museum (부산박물관) is on the same road and lets people in until 17:00. From October to April the cemetery stops entry 15 minutes earlier, at 16:45, so see it first. From May to September it lets people in until 17:45, so you can start with the museum.
 
 1. **14:00** UN Memorial Cemetery, starting with the film
 2. **15:30** Busan Museum (free, open until 18:00)
