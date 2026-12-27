@@ -1,7 +1,7 @@
 ---
 title: "Chợ Gukje và chợ Bupyeong Kkangtong khác gì nhau, nên đi chợ nào? Chủ nhật và buổi tối chọn Kkangtong"
 date: 2026-12-27T15:40:00+09:00
-description: "Chợ Gukje hợp để xem quần áo, đồ gia dụng; chợ Bupyeong Kkangtong hợp để ăn. Chợ Gukje nghỉ Chủ nhật, còn Kkangtong có chợ đêm từ 19:30 mỗi ngày. Giờ mở cửa, ngày nghỉ và cửa ra ga trong một bảng."
+description: "Chợ Gukje hợp để xem quần áo, đồ gia dụng; chợ Bupyeong Kkangtong hợp để ăn. Chợ Gukje nghỉ Chủ nhật, còn Kkangtong có chợ đêm từ 19:30 mỗi ngày, trừ lễ Tết. Giờ mở cửa, ngày nghỉ và cửa ra ga trong một bảng."
 categories: ["Điểm đến Busan"]
 tags: ["Chợ Gukje và chợ Kkangtong khác gì", "Chợ Gukje", "Chợ Bupyeong Kkangtong", "chợ đêm Busan", "chợ Gukje Chủ nhật", "chợ ở Nampo-dong", "cửa ra ga Jagalchi"]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Gukje Market vs Bupyeong Kkangtong Market: Which One Should You Visit? (Sundays & Nights Decide It)"
 date: 2026-12-27T15:40:00+09:00
-description: "Gukje Market is for browsing clothes and household goods; Bupyeong Kkangtong Market is for eating. Gukje closes on Sundays, while Kkangtong has a night market from 19:30 daily. Hours, closed days and subway exits in one table."
+description: "Gukje Market is for browsing clothes and household goods; Bupyeong Kkangtong Market is for eating. Gukje closes on Sundays, while Kkangtong has a night market from 19:30 daily except major holidays. Hours, closed days and subway exits in one table."
 categories: ["Busan Attractions"]
 tags: ["Gukje Market vs Kkangtong Market", "Gukje Market", "Bupyeong Kkangtong Market", "Busan night market", "Gukje Market Sunday", "Nampo-dong markets", "Jagalchi Station exit"]
 ---
