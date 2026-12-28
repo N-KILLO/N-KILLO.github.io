@@ -6,7 +6,7 @@ categories: ["Điểm đến Busan"]
 tags: ["Trang phục Công viên Tưởng niệm Liên Hợp Quốc", "Công viên Tưởng niệm Liên Hợp Quốc", "UNMCK", "Công viên Hòa bình Busan", "Ga Daeyeon"]
 ---
 
-**Không được. Legging và đồ thể thao đều bị cấm ở Công viên Tưởng niệm Liên Hợp Quốc (유엔기념공원), dép lê và dép xỏ ngón cũng vậy.** Theo quy định, khách ăn mặc không phù hợp có thể bị từ chối ngay ở cổng. Bạn chỉ cần mặc thêm một chiếc quần dài thường bên ngoài và đi giày kín là ổn.
+**Không được. Legging và đồ thể thao đều bị cấm ở Công viên Tưởng niệm Liên Hợp Quốc (유엔기념공원), dép lê và dép xỏ ngón cũng vậy.** Theo quy định, khách ăn mặc không phù hợp có thể bị từ chối ngay ở cổng. Chắc chắn nhất là bạn thay quần dài thường và đi giày kín trước khi tới.
 
 {{< figure src="un-cemetery-main-gate.jpg" alt="Cổng chính với những cột trắng xòe ra như cành cây đỡ mái, tường đá có tên công viên và biển địa chỉ" caption="Cổng chính. Trang phục không đúng quy định có thể bị từ chối tại đây (theo UNMCK, kiểm tra tháng 12/2026) (chụp tháng 9/2023) · Ảnh: Tổng cục Du lịch Hàn Quốc, PhotoKorea, 오경택 · KOGL loại 1" >}}
 
@@ -17,7 +17,7 @@ tags: ["Trang phục Công viên Tưởng niệm Liên Hợp Quốc", "Công vi�
 | Legging, đồ đạp xe và đồ bó sát khác | **Cấm vào** |
 | Đồ thể thao | **Cấm vào** |
 | Đồ quá hở | **Cấm vào** |
-| Dép lê, dép xỏ ngón | **Cấm vào** |
+| Dép lê, dép xỏ ngón | **Cấm vào** (theo bản tiếng Hàn) |
 | Mũ che nắng, khẩu trang, găng tay loại dùng khi tập thể thao | Bị cấm trong bản tiếng Anh |
 | Quần jean, giày thể thao, áo phao | Không nằm trong danh sách cấm |
 
@@ -29,7 +29,7 @@ Tên gọi là công viên nhưng đây là nghĩa trang của binh sĩ Liên H�
 
 ## Đã lỡ mặc legging đến rồi thì sao?
 
-- **Có mang đồ thay**: mặc thêm quần dài trước khi tới cổng. Hôm nào đi [đường ven biển Igidae]({{< relref "/posts/oryukdo-skywalk-igidae-guide" >}}) trước thì bạn bỏ sẵn quần vào túi từ sáng.
+- **Có mang đồ thay**: thay quần dài trước khi tới cổng. Mặc quần dài ra ngoài legging cũng là một cách, nhưng không bảo đảm được vào, nên bạn hãy gọi hỏi trước. Hôm nào đi [đường ven biển Igidae]({{< relref "/posts/oryukdo-skywalk-igidae-guide" >}}) trước thì bạn bỏ sẵn quần vào túi từ sáng.
 - **Không có đồ thay**: đổi sang Công viên Hòa bình (평화공원) ở gần đó. Đây là nơi nghỉ ngơi cho người dân do quận Nam-gu quản lý, tách biệt với nghĩa trang.
 - **Không chắc có được không**: gọi +82-51-625-0625 hỏi trước khi đi.
 

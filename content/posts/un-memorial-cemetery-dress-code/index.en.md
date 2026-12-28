@@ -6,7 +6,7 @@ categories: ["Busan Attractions"]
 tags: ["UN Memorial Cemetery dress code", "UNMCK", "UN Memorial Cemetery leggings", "UN Memorial Cemetery Busan", "UN Peace Park Busan", "Daeyeon Station"]
 ---
 
-**No. Leggings and sportswear aren't allowed at the UN Memorial Cemetery (유엔기념공원), and neither are slippers or flip-flops.** The cemetery says visitors who break the dress code can be stopped at the entrance. Ordinary long trousers over the top and a pair of closed shoes will fix it.
+**No. Leggings and sportswear aren't allowed at the UN Memorial Cemetery (유엔기념공원), and neither are slippers or flip-flops.** The cemetery says visitors who break the dress code can be stopped at the entrance. Your safest bet is to change into ordinary long trousers and closed shoes.
 
 {{< figure src="un-cemetery-main-gate.jpg" alt="Main gate with white pillars branching like trees under a wide roof, and a stone wall with the cemetery's name and a UN Pyeonghwa-ro 93 address plate" caption="The main gate, where you can be refused entry over your clothes (UNMCK, checked December 2026) (September 2023) · Photo: Korea Tourism Organization PhotoKorea, 오경택 · KOGL Type 1" >}}
 
@@ -17,7 +17,7 @@ tags: ["UN Memorial Cemetery dress code", "UNMCK", "UN Memorial Cemetery legging
 | Leggings, cycling kit, other skin-tight gear | **Not allowed** |
 | Sportswear, sweatsuits | **Not allowed** |
 | Very revealing clothes | **Not allowed** |
-| Slippers, flip-flops | **Not allowed** |
+| Slippers, flip-flops | **Not allowed** (Korean rules) |
 | Sun visors, masks and gloves made for exercise | Banned on the English rules page |
 | Jeans, sneakers, padded jackets | Not on the banned list |
 
@@ -29,7 +29,7 @@ The Korean name says "park," but UN troops who died in the Korean War are buried
 
 ## Already in leggings?
 
-- **If you have spare clothes:** pull on long trousers before you reach the gate. Walking the [Igidae coastal trail]({{< relref "/posts/oryukdo-skywalk-igidae-guide" >}}) first? Pack a pair that morning.
+- **If you have spare clothes:** change into long trousers before you reach the gate. Pulling them on over leggings may work, but it doesn't guarantee entry, so call first. Walking the [Igidae coastal trail]({{< relref "/posts/oryukdo-skywalk-igidae-guide" >}}) first? Pack a pair that morning.
 - **If you don't:** go to the nearby Peace Park (평화공원) instead. It's a public park run by the Nam-gu district office, not part of the cemetery.
 - **If it's borderline:** call +82-51-625-0625 before you set out.
 
