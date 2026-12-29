@@ -1,5 +1,5 @@
 ---
-title: "Gửi hành lý từ ga Busan về khách sạn: mấy giờ hết nhận? Trước 14:50, đến nơi trước 19:00"
+title: "Gửi hành lý từ ga Busan về khách sạn: mấy giờ hết nhận? Trước 14:50, đến nơi chậm nhất 19:00"
 date: 2026-12-29T15:40:00+09:00
 description: "Gửi vali ở Zim Carry trong ga Busan trước 14:50, hành lý đến lễ tân khách sạn lúc 16:00–19:00 cùng ngày. Đặt online trong ngày chỉ đến 11:00."
 categories: ["Di chuyển ở Busan"]
