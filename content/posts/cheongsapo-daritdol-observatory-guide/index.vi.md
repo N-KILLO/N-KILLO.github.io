@@ -57,11 +57,11 @@ Gió trên biển mạnh hơn trong phố nhiều. Bạn mang theo găng tay và
 
 **Trạm Daritdol Skywalk (다릿돌전망대)** nằm ngay trước đài quan sát nên đi cách này ít phải đi bộ nhất. Vé một lượt là 10.000 won nếu lên ở Mipo hoặc Songjeong, 8.000 won nếu lên ở Cheongsapo hay các trạm giữa đường. Vé một lượt xuống tàu là hết hiệu lực. Nếu muốn xuống tham quan rồi đi tiếp, bạn mua vé hai lượt (14.000 won).
 
-Mùa đông (tháng 11 đến tháng 2), chuyến cuối rời Mipo và Songjeong lúc 19:00. Đài mở đến 20:00 nhưng quá 7 giờ tối một chút là hết tàu. Quầy ngừng bán vé 10 phút trước chuyến cuối, nên nếu về bằng tàu, **bạn hãy có mặt ở trạm trước 18:40**.
+Mùa đông (tháng 11 đến tháng 2), chuyến cuối từ trạm này là **19:07 đi Mipo và 19:12 đi Songjeong**. Đài mở đến 20:00 nhưng tàu hết trước. Hàng chờ lên tàu đóng 10 phút trước giờ chạy, nên nếu về bằng tàu, **bạn hãy có mặt ở trạm trước 18:40**.
 
 ### Tàu điện ngầm và xe buýt làng
 
-Từ **cửa ra 5 ga Jangsan (장산역)** tuyến 2, hoặc cửa ra 1 ga Haeundae (해운대역), bạn đi xe buýt làng **해운대구2 (Haeundae-gu 2)** đến trạm cuối Cheongsapo (청사포), rồi đi bộ khoảng 400 m về hướng Songjeong. Từ ga Haeundae đến ga Jangsan là hai trạm tàu điện.
+Từ **ga Jangsan (장산역)** tuyến 2, hoặc cửa ra 1 ga Haeundae (해운대역), bạn đi xe buýt làng **해운대구2 (Haeundae-gu 2)** đến trạm cuối Cheongsapo (청사포), rồi đi bộ khoảng 400 m về hướng Songjeong. Từ ga Haeundae đến ga Jangsan là hai trạm tàu điện.
 
 ### Đi bộ
 
@@ -76,7 +76,7 @@ Có lối đi bộ chạy dọc tuyến đường sắt cũ. Khoảng cách tín
 
 Trời lạnh mà đi bộ 2,9 km cả đi lẫn về thì khá mệt. Lượt đi bạn đi tàu, lượt về đi bộ đến Cheongsapo rồi lên xe buýt làng sẽ nhẹ nhàng hơn.
 
-{{< maps places="청사포다릿돌전망대|Đài quan sát Daritdol Cheongsapo (청사포 다릿돌전망대); 해운대블루라인파크 청사포정거장|Ga Cheongsapo, Beach Train (청사포정거장); 청사포공영주차장|Bãi xe công cộng Cheongsapo (청사포 공영주차장); 장산역|Ga Jangsan, tuyến 2, cửa ra 5 đi xe buýt làng (장산역); 해월전망대|Đài quan sát Haewol (해월전망대)" >}}
+{{< maps places="청사포다릿돌전망대|Đài quan sát Daritdol Cheongsapo (청사포 다릿돌전망대); 해운대블루라인파크 청사포정거장|Ga Cheongsapo, Beach Train (청사포정거장); 청사포공영주차장|Bãi xe công cộng Cheongsapo (청사포 공영주차장); 장산역|Ga Jangsan, tuyến 2, đổi sang xe buýt làng (장산역); 해월전망대|Đài quan sát Haewol (해월전망대)" >}}
 
 ## Gửi xe
 
@@ -118,7 +118,7 @@ Sky Capsule dừng ở ga Cheongsapo. Từ đó bạn đi bộ 0,6 km hoặc đ�
 - Tổng cục Du lịch Hàn Quốc: [Đài quan sát Daritdol](https://access.visitkorea.or.kr/ms/detail.do?cotId=3d00a4cd-36ff-4d13-8528-fb86a7567258) (tiếng Hàn, cập nhật 18/12/2026) · [trang tiếng Anh](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112698) · [Đài quan sát Haewol](https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=13e155e8-eb73-4520-85e9-6b5bfbfff0b2) (tiếng Hàn)
 - Quận Haeundae (tiếng Hàn): [tin kéo dài giờ mở cửa](https://www.haeundae.go.kr/reserve/board/view.do?boardId=BBS_0000067&menuCd=DOM_000000401001002001&paging=ok&startPage=1&dataSid=3133697) · [giới thiệu điểm đến](https://www.haeundae.go.kr/tour/board/view.do?boardId=BBS_0000103&menuCd=DOM_000000301001000000&dataSid=3004344) · [bãi xe công cộng](https://www.haeundae.go.kr/tour/board/list.do?boardId=BBS_0000076&menuCd=DOM_000000102005001001)
 - [Quận Haeundae thông báo mở cửa từ 7 giờ, áp dụng từ tháng 6/2025](https://www.hankookilbo.com/News/Read/A2025051414320002624) (báo Hankook Ilbo, tiếng Hàn)
-- Haeundae Blueline Park: [giá vé](https://www.bluelinepark.com/fare.do) · [giờ chạy và khoảng cách Beach Train](https://www.bluelinepark.com/beachTramTime.do) · [đường đi](https://www.bluelinepark.com/mapList.do)
+- Haeundae Blueline Park: [giá vé](https://www.bluelinepark.com/fare.do) · [giờ chạy và khoảng cách Beach Train](https://www.bluelinepark.com/beachTramTime.do) · [giờ tàu theo từng trạm](https://www.bluelinepark.com/traintime.do) · [hướng dẫn đi tàu](https://www.bluelinepark.com/information.do) · [đường đi](https://www.bluelinepark.com/mapList.do)
 - [Visit Busan, ba skywalk của Busan](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201001001000&uc_seq=282&lang_cd=ko) (tiếng Hàn)
 - [Viện Thiên văn Hàn Quốc, giờ mặt trời mọc và lặn theo tháng](https://astro.kasi.re.kr/life/pageView/6) (Busan, tháng 1–2/2027)
 - Ảnh: Tổng cục Du lịch Hàn Quốc, PhotoKorea (KOGL loại 1)

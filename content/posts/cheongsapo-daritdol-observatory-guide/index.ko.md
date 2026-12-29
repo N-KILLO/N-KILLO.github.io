@@ -57,11 +57,11 @@ tags: ["청사포 다릿돌전망대", "다릿돌전망대 운영시간", "다�
 
 전망대 바로 앞에 **다릿돌전망대 정거장**이 있어 가장 적게 걷습니다. 1회권은 미포·송정에서 타면 10,000원, 청사포나 중간 정거장에서 타면 8,000원이에요. 내려서 구경하고 다시 탈 거라면 2회권(14,000원)을 사세요. 1회권은 한 번 내리면 끝입니다.
 
-겨울(11\~2월) 막차는 미포와 송정에서 19:00에 출발합니다. 전망대는 20:00까지 열지만 7시를 조금 넘기면 열차가 끊겨요. 발권은 막차 10분 전에 마감하니, 열차로 돌아갈 거라면 **늦어도 18:40에는 정거장으로** 나오세요.
+겨울(11\~2월)에 이 정거장을 지나는 막차는 **미포행 19:07, 송정행 19:12**입니다. 전망대는 20:00까지 열지만 열차가 먼저 끊겨요. 출발 10분 전에 탑승 대기를 마감하니, 열차로 돌아갈 거라면 **늦어도 18:40에는 정거장으로** 나오세요.
 
 ### 지하철 + 마을버스
 
-2호선 **장산역 5번 출구**나 해운대역 1번 출구에서 마을버스 **해운대구2**를 타고 종점 청사포에서 내립니다. 거기서 송정 방향으로 400m쯤 걸으면 전망대예요. 해운대역에서 장산역까지는 지하철로 두 정거장입니다.
+2호선 **장산역**이나 해운대역 1번 출구에서 마을버스 **해운대구2**를 타고 종점 청사포에서 내립니다. 거기서 송정 방향으로 400m쯤 걸으면 전망대예요. 해운대역에서 장산역까지는 지하철로 두 정거장입니다.
 
 ### 걸어서
 
@@ -76,7 +76,7 @@ tags: ["청사포 다릿돌전망대", "다릿돌전망대 운영시간", "다�
 
 추운 날 2.9km를 왕복하면 지칩니다. 갈 때는 열차, 올 때는 청사포까지만 걸어 마을버스를 타는 쪽이 편해요.
 
-{{< maps places="청사포다릿돌전망대|청사포 다릿돌전망대; 해운대블루라인파크 청사포정거장|청사포정거장; 청사포공영주차장|청사포 공영주차장; 장산역|장산역 (2호선, 5번 출구 마을버스); 해월전망대|해월전망대" >}}
+{{< maps places="청사포다릿돌전망대|청사포 다릿돌전망대; 해운대블루라인파크 청사포정거장|청사포정거장; 청사포공영주차장|청사포 공영주차장; 장산역|장산역 (2호선, 마을버스 환승); 해월전망대|해월전망대" >}}
 
 ## 주차
 
@@ -118,7 +118,7 @@ tags: ["청사포 다릿돌전망대", "다릿돌전망대 운영시간", "다�
 - 한국관광공사: [청사포 다릿돌전망대](https://access.visitkorea.or.kr/ms/detail.do?cotId=3d00a4cd-36ff-4d13-8528-fb86a7567258)(2026년 12월 18일 수정) · [영문 안내](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112698) · [해월전망대](https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=13e155e8-eb73-4520-85e9-6b5bfbfff0b2)
 - 해운대구: [운영시간 연장 소식](https://www.haeundae.go.kr/reserve/board/view.do?boardId=BBS_0000067&menuCd=DOM_000000401001002001&paging=ok&startPage=1&dataSid=3133697) · [관광명소 안내](https://www.haeundae.go.kr/tour/board/view.do?boardId=BBS_0000103&menuCd=DOM_000000301001000000&dataSid=3004344) · [공영주차장](https://www.haeundae.go.kr/tour/board/list.do?boardId=BBS_0000076&menuCd=DOM_000000102005001001)
 - [해운대구 발표 보도: 2025년 6월부터 오전 7시 개방](https://www.hankookilbo.com/News/Read/A2025051414320002624) (한국일보)
-- 해운대블루라인파크: [요금](https://www.bluelinepark.com/fare.do) · [해변열차 운행시간·거리](https://www.bluelinepark.com/beachTramTime.do) · [오시는 길](https://www.bluelinepark.com/mapList.do)
+- 해운대블루라인파크: [요금](https://www.bluelinepark.com/fare.do) · [해변열차 운행시간·거리](https://www.bluelinepark.com/beachTramTime.do) · [정거장별 열차 시간표](https://www.bluelinepark.com/traintime.do) · [이용안내](https://www.bluelinepark.com/information.do) · [오시는 길](https://www.bluelinepark.com/mapList.do)
 - [비짓부산 부산 3대 스카이워크](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201001001000&uc_seq=282&lang_cd=ko)
 - [한국천문연구원 월별 해/달 출몰시각](https://astro.kasi.re.kr/life/pageView/6) (부산, 2027년 1\~2월)
 - 사진: 한국관광공사 포토코리아 (공공누리 제1유형)

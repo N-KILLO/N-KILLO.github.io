@@ -57,11 +57,11 @@ It's a lot windier over the water than in the city. Bring gloves and a hat that 
 
 The **Daritdol Skywalk stop (다릿돌전망대)** is right in front, so this is the least walking. A single ride costs 10,000 won from Mipo or Songjeong and 8,000 won from Cheongsapo or a stop in between. A single ends when you get off, so buy the two-ride ticket (14,000 won) if you plan to look around and get back on.
 
-In winter (Nov–Feb) the last trains leave Mipo and Songjeong at 19:00. The deck stays open until 20:00, but the trains are gone shortly after 7. Ticket sales stop 10 minutes before the last train, so if you're riding back, **be at the stop by 18:40**.
+In winter (Nov–Feb) the last trains from this stop are **19:07 toward Mipo and 19:12 toward Songjeong**. The deck stays open until 20:00, but the trains finish first. Boarding lines close 10 minutes before departure, so if you're riding back, **be at the stop by 18:40**.
 
 ### Subway and village bus
 
-From **Exit 5 of Jangsan Station (장산역)** on Line 2, or Exit 1 of Haeundae Station (해운대역), take village bus **Haeundae-gu 2 (해운대구2)** to the last stop, Cheongsapo (청사포). Walk about 400 m toward Songjeong. Jangsan is two subway stops from Haeundae.
+From **Jangsan Station (장산역)** on Line 2, or Exit 1 of Haeundae Station (해운대역), take village bus **Haeundae-gu 2 (해운대구2)** to the last stop, Cheongsapo (청사포). Walk about 400 m toward Songjeong. Jangsan is two subway stops from Haeundae.
 
 ### On foot
 
@@ -76,7 +76,7 @@ A walking path follows the old railway line. These distances come from the offic
 
 Walking 2.9 km each way gets old in the cold. Ride the train there, then walk only as far as Cheongsapo and take the village bus.
 
-{{< maps places="청사포다릿돌전망대|Cheongsapo Daritdol Observatory (청사포 다릿돌전망대); 해운대블루라인파크 청사포정거장|Cheongsapo Station, Beach Train (청사포정거장); 청사포공영주차장|Cheongsapo public parking lot (청사포 공영주차장); 장산역|Jangsan Station, Line 2, village bus from Exit 5 (장산역); 해월전망대|Haewol Observatory (해월전망대)" >}}
+{{< maps places="청사포다릿돌전망대|Cheongsapo Daritdol Observatory (청사포 다릿돌전망대); 해운대블루라인파크 청사포정거장|Cheongsapo Station, Beach Train (청사포정거장); 청사포공영주차장|Cheongsapo public parking lot (청사포 공영주차장); 장산역|Jangsan Station, Line 2, village bus transfer (장산역); 해월전망대|Haewol Observatory (해월전망대)" >}}
 
 ## Parking
 
@@ -118,7 +118,7 @@ The capsule ends at Cheongsapo Station. From there, walk 0.6 km or change to the
 - Korea Tourism Organization: [Cheongsapo Daritdol Observatory](https://access.visitkorea.or.kr/ms/detail.do?cotId=3d00a4cd-36ff-4d13-8528-fb86a7567258) (Korean, updated December 18, 2026) · [English page](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112698) · [Haewol Observatory](https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=13e155e8-eb73-4520-85e9-6b5bfbfff0b2) (Korean)
 - Haeundae-gu (Korean): [extended hours](https://www.haeundae.go.kr/reserve/board/view.do?boardId=BBS_0000067&menuCd=DOM_000000401001002001&paging=ok&startPage=1&dataSid=3133697) · [attraction page](https://www.haeundae.go.kr/tour/board/view.do?boardId=BBS_0000103&menuCd=DOM_000000301001000000&dataSid=3004344) · [public parking](https://www.haeundae.go.kr/tour/board/list.do?boardId=BBS_0000076&menuCd=DOM_000000102005001001)
 - [Haeundae-gu's announcement of 07:00 opening from June 2025](https://www.hankookilbo.com/News/Read/A2025051414320002624) (Hankook Ilbo, Korean)
-- Haeundae Blueline Park: [fares](https://www.bluelinepark.com/fare.do) · [Beach Train hours and distances](https://www.bluelinepark.com/beachTramTime.do) · [directions](https://www.bluelinepark.com/mapList.do)
+- Haeundae Blueline Park: [fares](https://www.bluelinepark.com/fare.do) · [Beach Train hours and distances](https://www.bluelinepark.com/beachTramTime.do) · [timetable by stop](https://www.bluelinepark.com/traintime.do) · [rider information](https://www.bluelinepark.com/information.do) · [directions](https://www.bluelinepark.com/mapList.do)
 - [Visit Busan, Busan's three skywalks](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201001001000&uc_seq=282&lang_cd=ko) (Korean)
 - [Korea Astronomy and Space Science Institute, monthly sun and moon times](https://astro.kasi.re.kr/life/pageView/6) (Busan, January–February 2027)
 - Photos: Korea Tourism Organization PhotoKorea (KOGL Type 1)

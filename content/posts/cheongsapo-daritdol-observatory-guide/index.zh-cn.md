@@ -57,11 +57,11 @@ tags: ["青沙浦Daritdol展望台", "青沙浦", "海云台天空步道", "Haew
 
 **Daritdol展望台站**（다릿돌전망대）就在展望台前面，走路最少。单次票从尾浦、松亭上车是10,000韩元，从青沙浦或中间站上车是8,000韩元。单次票下车就作废，想下来逛完再上车，要买两次票（14,000韩元）。
 
-冬季（11月至2月）末班车19:00从尾浦和松亭发车。展望台开到20:00，但7点刚过列车就没了。末班车前10分钟停止售票，打算坐列车回去的话，**最晚18:40要回到车站**。
+冬季（11月至2月）从这一站上车的末班车是**开往尾浦19:07、开往松亭19:12**。展望台开到20:00，列车会先结束。发车前10分钟停止排队候车，打算坐列车回去的话，**最晚18:40要回到车站**。
 
 ### 地铁＋社区巴士
 
-在地铁2号线**苌山站（장산역）5号出口**，或海云台站（해운대역）1号出口，坐社区巴士“**해운대구2**”（海云台区2）到终点青沙浦（청사포），再往松亭方向走约400米。海云台站到苌山站坐地铁两站。
+在地铁2号线**苌山站**（장산역），或海云台站（해운대역）1号出口，坐社区巴士“**해운대구2**”（海云台区2）到终点青沙浦（청사포），再往松亭方向走约400米。海云台站到苌山站坐地铁两站。
 
 ### 步行
 
@@ -76,7 +76,7 @@ tags: ["青沙浦Daritdol展望台", "青沙浦", "海云台天空步道", "Haew
 
 大冷天来回走2.9公里挺累的。去的时候坐列车，回来走到青沙浦坐社区巴士，会轻松很多。
 
-{{< maps places="청사포다릿돌전망대|青沙浦Daritdol展望台（청사포 다릿돌전망대）; 해운대블루라인파크 청사포정거장|青沙浦站 海岸列车（청사포정거장）; 청사포공영주차장|青沙浦公营停车场（청사포 공영주차장）; 장산역|苌山站 2号线·5号出口坐社区巴士（장산역）; 해월전망대|Haewol展望台（해월전망대）" >}}
+{{< maps places="청사포다릿돌전망대|青沙浦Daritdol展望台（청사포 다릿돌전망대）; 해운대블루라인파크 청사포정거장|青沙浦站 海岸列车（청사포정거장）; 청사포공영주차장|青沙浦公营停车场（청사포 공영주차장）; 장산역|苌山站 2号线·换乘社区巴士（장산역）; 해월전망대|Haewol展望台（해월전망대）" >}}
 
 ## 停车
 
@@ -118,7 +118,7 @@ tags: ["青沙浦Daritdol展望台", "青沙浦", "海云台天空步道", "Haew
 - 韩国观光公社：[青沙浦Daritdol展望台](https://access.visitkorea.or.kr/ms/detail.do?cotId=3d00a4cd-36ff-4d13-8528-fb86a7567258)（韩语，2026年12月18日更新） · [英文页面](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112698) · [Haewol展望台](https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=13e155e8-eb73-4520-85e9-6b5bfbfff0b2)（韩语）
 - 海云台区（韩语）：[延长开放时间公告](https://www.haeundae.go.kr/reserve/board/view.do?boardId=BBS_0000067&menuCd=DOM_000000401001002001&paging=ok&startPage=1&dataSid=3133697) · [景点介绍](https://www.haeundae.go.kr/tour/board/view.do?boardId=BBS_0000103&menuCd=DOM_000000301001000000&dataSid=3004344) · [公营停车场](https://www.haeundae.go.kr/tour/board/list.do?boardId=BBS_0000076&menuCd=DOM_000000102005001001)
 - [海云台区宣布2025年6月起7点开门](https://www.hankookilbo.com/News/Read/A2025051414320002624)（韩国日报，韩语）
-- 海云台Blueline Park：[票价](https://www.bluelinepark.com/fare.do) · [海岸列车时间和距离](https://www.bluelinepark.com/beachTramTime.do) · [交通](https://www.bluelinepark.com/mapList.do)
+- 海云台Blueline Park：[票价](https://www.bluelinepark.com/fare.do) · [海岸列车时间和距离](https://www.bluelinepark.com/beachTramTime.do) · [各站时刻表](https://www.bluelinepark.com/traintime.do) · [乘车须知](https://www.bluelinepark.com/information.do) · [交通](https://www.bluelinepark.com/mapList.do)
 - [Visit Busan 釜山三大天空步道](https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201001001000&uc_seq=282&lang_cd=ko)（韩语）
 - [韩国天文研究院 每月日出日落](https://astro.kasi.re.kr/life/pageView/6)（釜山，2027年1～2月）
 - 图片：韩国观光公社 PhotoKorea（公共著作权第1类型）
